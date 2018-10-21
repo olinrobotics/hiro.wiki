@@ -55,7 +55,7 @@ sudo ufw allow 50001/tcp
 **PLEASE MAKE SURE THE ARM IS CLEAR BEFORE MOVING**
 
 8. Launch ROS message  
-`rosrun hiro ur5_arm_node.py`  
+`rosrun hiro ur5_arm_node.py _robot_ip:=10.42.0.54`  
 **PLEASE MAKE SURE THE ARM IS CLEAR BEFORE MOVING**  
 The arm can be controlled either by joint-based behavior through `behaviors_cmd_%arm_name` or by xyz coordinates through `coordinates_cmd%arm_name`
 
