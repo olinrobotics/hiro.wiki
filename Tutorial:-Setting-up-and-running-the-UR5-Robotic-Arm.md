@@ -47,7 +47,7 @@ sudo ufw allow 50001/tcp
 ## Running the Arm
 
 6. Launch connection  
-```roslaunch ur_modern_driver ur5_bringup.launch robot_ip:=10.42.0.175```
+```roslaunch ur_modern_driver ur5_bringup.launch robot_ip:=10.42.0.54```  
 **Check the arm's control panel to verify the robot IP**
 
 7. Test command  
