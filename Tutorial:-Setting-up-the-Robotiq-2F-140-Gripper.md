@@ -19,10 +19,6 @@ At this point you should see the red LED on the gripper steadily on.
 
 **Step 1** Driver Installation
 
-In a separate folder, run the following command to clone the Robotiq master repo. Once cloned, checkout ```kinetic-devel``` branch.
-```
-git clone https://github.com/ros-industrial/robotiq.git
-```
 Install the following dependencies:
 Modbus:
 ```
@@ -32,7 +28,11 @@ EtherCAT soem library
 ```
 sudo apt-get install ros-kinetic-soem
 ```
-After you've completed these steps, copy the ```robotiq_2f_gripper_control```, ```robotiq_ethercat``` and ```robotiq_modbus_rtu``` to your ```catkin_ws/src``` folder. Then run the following in the catkin_ws root directory:
+In a separate folder, run the following command to clone the Robotiq master repo. Once cloned, checkout ```kinetic-devel``` branch.
+```
+git clone https://github.com/ros-industrial/robotiq.git
+```
+After you've completed these steps, copy the ```robotiq_2f_gripper_control```, ```robotiq_ethercat``` and ```robotiq_modbus_rtu``` folders from the git repo to your ```catkin_ws/src``` folder. Then run the following in the catkin_ws root directory:
 ```
 catkin_make
 ```
