@@ -19,7 +19,7 @@ At this point you should see the red LED on the gripper steadily on.
 
 **Step 1** Driver Installation
 
-In a separate folder, run the following command to clone the master branch. Once cloned, checkout ```kinetic-devel``` branch.
+In a separate folder, run the following command to clone the Robotiq master repo. Once cloned, checkout ```kinetic-devel``` branch.
 ```
 git clone https://github.com/ros-industrial/robotiq.git
 ```
