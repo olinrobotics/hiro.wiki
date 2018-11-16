@@ -22,3 +22,6 @@
 
 6. Tutorial: Depth Camera
 - [RealSense Camera](https://github.com/olinrobotics/HIRo/wiki/Install-ROS-Wrapper-2.0-for-Intel-RealSense-Devices)
+
+7. Tutorial: Robotiq Adaptive Gripper
+- [Gripper](https://github.com/olinrobotics/hiro/wiki/Tutorial:-Setting-up-the-Robotiq-2F-140-Gripper)
