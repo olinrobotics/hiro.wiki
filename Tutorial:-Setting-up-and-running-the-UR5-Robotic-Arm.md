@@ -57,7 +57,7 @@ sudo ufw allow 50001/tcp
 8. Launch ROS topic  
 `rosrun hiro ur5_arm_node.py _robot_ip:=10.42.0.54`  
 **PLEASE MAKE SURE THE ARM IS CLEAR BEFORE MOVING**  
-The arm can be controlled either by joint-based behavior through `behaviors_cmd_%arm_name` or by xyz coordinates through `coordinates_cmd%arm_name`
+The arm can be controlled either by joint-based behavior through `behaviors_cmd_%arm_name` or by xyz coordinates through `coordinates_cmd%arm_name` For further example about how to control the arm, please reference [this code](https://github.com/olinrobotics/hiro/blob/master/hiro_archive/Spring_2018_Project_Gemini/Planning/path_planner.py).
 
 
 ***
