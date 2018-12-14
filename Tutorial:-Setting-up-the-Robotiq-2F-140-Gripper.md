@@ -65,4 +65,4 @@ Now you should see the LED on the gripper turn The driver listens for messages o
 ```
 rosrun robotiq_2f_gripper_control Robotiq2FGripperSimpleController.py
 ```
-Congrats! You've just finished configuring the Robotiq 2F-140 gripper. If you want to find further example about how to use the gripper, please reference [a link](https://github.com/olinrobotics/hiro/blob/master/hiro_active/projects/robotiq_gripper_example.py)
+Congrats! You've just finished configuring the Robotiq 2F-140 gripper. If you want to find further example about how to use the gripper, please reference [this code](https://github.com/olinrobotics/hiro/blob/master/hiro_active/projects/robotiq_gripper_example.py)
