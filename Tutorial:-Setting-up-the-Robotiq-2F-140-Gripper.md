@@ -31,6 +31,10 @@ sudo apt-get install ros-kinetic-soem
 In a separate folder, run the following command to clone the Robotiq master repo. Once cloned, checkout ```kinetic-devel``` branch.
 ```
 git clone https://github.com/ros-industrial/robotiq.git
+cd ros-industrial
+git branch kinetic-devel
+git checkout kinetic-devel
+git pull origin kinetic-devel
 ```
 After you've completed these steps, copy the ```robotiq_2f_gripper_control```, ```robotiq_ethercat``` and ```robotiq_modbus_rtu``` folders from the git repo to your ```catkin_ws/src``` folder. Then run the following in the catkin_ws root directory:
 ```
