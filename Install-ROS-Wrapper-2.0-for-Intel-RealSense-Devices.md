@@ -6,7 +6,13 @@ Welcome to the **ROS Wrapper 2.0 Depth Sensing** wiki!
 | D400          | 5.08.15.0 +   | 
 | SR300         | 3.10.10.0 +   |   
 
-Below are instructions to run ros on the Intel realsense Camera.
+### Instructions
+Follow the lastest instructions to install **ROS Wrapper for Realsense** here: https://github.com/intel-ros/realsense.
+
+### Archive
+_(This is the old installation instructions. Follow the above instructions first before trying the below.)_
+
+Below are the instructions to run ROS on the Intel realsense Camera.
 
 **Prerequisite:** Follow the instructions from [IntelRealSense/librealsense](https://github.com/IntelRealSense/librealsense/blob/master/doc/installation.md) to install librealsense and clone the package to `~/catkin_ws/src`.
 
