@@ -24,9 +24,7 @@
 7. Tutorial: Motion in ROS
 - [URDF](/olinrobotics/HIRo/wiki/Tutorial:-Creating-a-URDF-For-Your-Robot)
 - [MoveIt](/olinrobotics/HIRo/wiki/Tutorial:-Configuring-MoveIt!-for-Your-Robot)
-- [IKFast](/olinrobotics/HIRo/wiki/Tutorial:Creating-A-Custom-IKFast-Plugin)
 - [MoveGroup](/olinrobotics/HIRo/wiki/Tutorial:-Using-Move-Group)
-- [ros-control](/olinrobotics/HIRo/wiki/Tutorial:Creating-A-Custom-IKFast-Plugin)
 
 8. Tutorial: Speech To Text
 - [STT](/olinrobotics/HIRo/wiki/Tutorial:-Speech-To-Text)
