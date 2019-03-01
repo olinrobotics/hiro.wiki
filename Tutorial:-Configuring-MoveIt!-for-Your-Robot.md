@@ -1,6 +1,6 @@
 ## Configuring MoveIt! for Your Robot
 
-If you haven't generated your URDF yet, visit [Creating a URDF For Your Robot](https://github.com/olinrobotics/edwin/wiki/Tutorial:-Creating-a-URDF-For-Your-Robot).
+If you haven't generated your URDF yet, visit [Creating a URDF For Your Robot](https://github.com/olinrobotics/hiro/wiki/Tutorial:-Creating-a-URDF-For-Your-Robot).
 
 ### What is *MoveIt!* ?
 
