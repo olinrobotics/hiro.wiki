@@ -12,7 +12,7 @@ Assuming you have the above ready to go, follow these steps:
 Check if you're in the correct groups:  
 `sudo usermod -a -G dialout,tty $USER`
 
-If you completed step 0, then MAKE SURE TO LOG OUT and LOG BACK IN (one time thing), then continue the below steps:
+If you completed step 0, then **MAKE SURE TO LOG OUT** and **LOG BACK IN** (one time thing), then continue the below steps:
 
 ## Dependencies + Build
 
