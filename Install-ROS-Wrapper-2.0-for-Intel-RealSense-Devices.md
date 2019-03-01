@@ -6,10 +6,10 @@ Welcome to the **ROS Wrapper 2.0 Depth Sensing** wiki!
 | D400          | 5.08.15.0 +   | 
 | SR300         | 3.10.10.0 +   |   
 
-### Instructions
+## Instructions
 Follow the lastest instructions to install **ROS Wrapper for Realsense** here: https://github.com/intel-ros/realsense.
 
-### Archive
+## Archive
 _(This is the old installation instructions. Follow the above instructions first before trying the below.)_
 
 Below are the instructions to run ROS on the Intel realsense Camera.
@@ -20,9 +20,7 @@ Below are the instructions to run ROS on the Intel realsense Camera.
 
 **Step 2:** Unzip the file and open the `README.md` file in Atom/Sublime/Pycharm and follow the instructions. You can also find the online `README.md` [here](https://github.com/intel-ros/realsense).
 
-**Step 3:** If `rs_rgbd` not found, go to `~/catkin_ws/src` and `git clone https://github.com/ros-drivers/rgbd_launch.git`. Then run `catkin_make`.
-
-**Step 4:** Run sample code using the camera. To start the camera node in ROS, plug in the camera, then type the following command: 
+**Step 3:** Run sample code using the camera. To start the camera node in ROS, plug in the camera, then type the following command: 
 
 ```bash
 roslaunch realsense2_camera rs_rgbd.launch
@@ -30,8 +28,11 @@ roslaunch realsense2_camera rs_rgbd.launch
 
 This will stream all camera sensors and publish data to appropriate ROS topics.
 
+## TroubleShooting
 
-**References:**
+If `rs_rgbd` not found, go to `cd ~/catkin_ws/src` and `git clone https://github.com/ros-drivers/rgbd_launch.git`. Then run `catkin_make`.
+
+## References
 
 https://github.com/intel-ros/realsense
 
