@@ -25,6 +25,3 @@
 - [URDF](/olinrobotics/HIRo/wiki/Tutorial:-Creating-a-URDF-For-Your-Robot)
 - [MoveIt](/olinrobotics/HIRo/wiki/Tutorial:-Configuring-MoveIt!-for-Your-Robot)
 - [MoveGroup](/olinrobotics/HIRo/wiki/Tutorial:-Using-Move-Group)
-
-8. Tutorial: Speech To Text
-- [STT](/olinrobotics/HIRo/wiki/Tutorial:-Speech-To-Text)
