@@ -70,6 +70,3 @@ The arm can be controlled either by joint-based behavior through `behaviors_cmd_
 
 To enable debug message output to the terminal window:  
 http://wiki.ros.org/rosconsole#Configuration
-
-If you need help, come find Kevin Zhang kevin.zhang@students.olin.edu or Khang Vu minhkhang.vu@students.olin.edu
-
