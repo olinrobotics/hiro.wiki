@@ -1,11 +1,39 @@
 # WelderBot Path Planning & Control
 
-## Overview
-**Gazebo** is a simulator and it doesn't do any motion planning. ROS is the middleware that allows Gazebo to talk to other software. **MoveIt** is a motion planning framework that uses ROS to talk to Gazebo.
+## Installation
 
-## MoveIt
-- Follow installation instructions on this page: https://ros-planning.github.io/moveit_tutorials/doc/getting_started/getting_started.html#download-the-example-code
+### Overview
+**Gazebo** is a simulator and it doesn't do any motion planning. ROS is the middleware that allows Gazebo to talk to other software. **MoveIt!** is a motion planning framework that uses ROS to talk to Gazebo.
+
+### MoveIt!
+Follow installation instructions on this page: https://ros-planning.github.io/moveit_tutorials/doc/getting_started/getting_started.html#download-the-example-code. Please change the word `melodic` to `kinetic` when installing the software, and follow their instructions to create a separate catkin workspace `ws_moveit`.
 
 **Tutorials:**
 - Follow this Setup Assistance tutorial: https://ros-planning.github.io/moveit_tutorials/doc/setup_assistant/setup_assistant_tutorial.html
 - Then begin following this tutorial: https://ros-planning.github.io/moveit_tutorials/doc/quickstart_in_rviz/quickstart_in_rviz_tutorial.html
+
+### Universal Robot
+This repository provides ROS support for the universal robots: https://github.com/ros-industrial/universal_robot
+
+Clone the repository into your catkin workspace, install the dependencies and build it:
+```
+cd ~/catkin_ws/src/
+git clone https://github.com/ros-industrial/universal_robot.git
+cd ~/catkin_ws
+catkin_make
+```
+
+To test your installation, run your simulated robot in **Gazebo** and fire up the **MoveIt!** node to perform control and planning tasks.
+
+To bring up the simulated robot in Gazebo, run:
+```
+roslaunch ur_gazebo ur5.launch 
+```
+For setting up the MoveIt! nodes to allow motion planning run:
+```
+roslaunch ur5_moveit_config ur5_moveit_planning_execution.launch sim:=true
+```
+For starting up RViz with a configuration including the MoveIt! Motion Planning plugin run:
+```
+roslaunch ur5_moveit_config moveit_rviz.launch config:=true
+```
