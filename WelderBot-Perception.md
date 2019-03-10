@@ -7,6 +7,12 @@ Install these packages to use the Kinect for XBox One camera.
 
 https://github.com/OpenKinect/libfreenect2
 
+To check your installation, go to `libfreenect2/build/` and try
+```
+./bin/Protonect
+```
+It should show 4 video channels. If you need `sudo` permission to run the above, make sure you set up udev rules for device access: `sudo cp ./platform/linux/udev/90-kinect2.rules /etc/udev/rules.d/`, then replug the Kinect.
+
 ### iai_kinect2
 This is a collection of tools and libraries for a ROS Interface to the Kinect One (Kinect v2).
 It contains:
@@ -17,7 +23,18 @@ It contains:
 
 https://github.com/code-iai/iai_kinect2
 
+Clone this repository into your catkin workspace, install the dependencies and build it:
+```
+cd ~/catkin_ws/src/
+git clone https://github.com/code-iai/iai_kinect2.git
+cd iai_kinect2
+rosdep install -r --from-paths .
+cd ~/catkin_ws
+catkin_make -DCMAKE_BUILD_TYPE="Release"
+```
+ 
 ### OpenNI 
+Please STOP. Go to **Running the program** section and try it before installing this.
 https://github.com/OpenNI/OpenNI
 
 ### Running the program
@@ -25,3 +42,8 @@ After installing these packages, run
 ```
 roslaunch kinect2_bridge kinect2_bridge.launch
 ```
+
+## Next steps
+* [ ] Visualize the data through rviz to check the ROS nodes (without writing code) 
+* [ ] Try to connect the camera with ROS to show RGB, Depth channels
+* [ ] Try to get the point cloud data
