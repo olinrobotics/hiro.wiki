@@ -43,6 +43,8 @@ After installing these packages, run
 roslaunch kinect2_bridge kinect2_bridge.launch
 ```
 
+https://medium.com/@zhanwenchen/install-cuda-9-2-and-cudnn-7-1-for-tensorflow-pytorch-gpu-on-ubuntu-16-04-1822ab4b2421
+
 ## Next steps
 * [ ] Visualize the data through rviz to check the ROS nodes (without writing code) 
 * [ ] Try to connect the camera with ROS to show RGB, Depth channels
