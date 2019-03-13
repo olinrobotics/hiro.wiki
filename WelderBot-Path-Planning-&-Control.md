@@ -16,7 +16,7 @@ Follow installation instructions on this page: https://ros-planning.github.io/mo
 This repository provides ROS support for the universal robots: https://github.com/ros-industrial/universal_robot
 
 Clone the repository into your catkin workspace, install the dependencies and build it:
-```
+```bash
 cd ~/catkin_ws/src/
 git clone https://github.com/ros-industrial/universal_robot.git
 cd ~/catkin_ws
@@ -26,14 +26,14 @@ catkin_make
 To test your installation, run your simulated robot in **Gazebo** and fire up the **MoveIt!** node to perform control and planning tasks.
 
 To bring up the simulated robot in Gazebo, run:
-```
+```bash
 roslaunch ur_gazebo ur5.launch 
 ```
 For setting up the MoveIt! nodes to allow motion planning run:
-```
+```bash
 roslaunch ur5_moveit_config ur5_moveit_planning_execution.launch sim:=true
 ```
 For starting up RViz with a configuration including the MoveIt! Motion Planning plugin run:
-```
+```bash
 roslaunch ur5_moveit_config moveit_rviz.launch config:=true
 ```
