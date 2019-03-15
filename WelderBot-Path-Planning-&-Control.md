@@ -27,11 +27,11 @@ To test your installation, run your simulated robot in **Gazebo** and fire up th
 
 To bring up the simulated robot in Gazebo, run:
 ```bash
-roslaunch ur_gazebo ur5.launch 
+roslaunch ur_gazebo ur5.launch limited:=true
 ```
 For setting up the MoveIt! nodes to allow motion planning run:
 ```bash
-roslaunch ur5_moveit_config ur5_moveit_planning_execution.launch sim:=true
+roslaunch ur5_moveit_config ur5_moveit_planning_execution.launch sim:=true limited:=true
 ```
 For starting up RViz with a configuration including the MoveIt! Motion Planning plugin run:
 ```bash
