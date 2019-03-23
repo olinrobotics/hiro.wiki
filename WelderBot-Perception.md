@@ -41,6 +41,6 @@ If the `roslaunch` throws errors, it'd probably have some issues with your graph
 
 ## Next steps
 * [x] Visualize the data through rviz to check the ROS nodes (without writing code) 
-* [ ] Try to connect the camera with ROS to show RGB, Depth channels
-* [ ] Try to visualize the point cloud data
+* [x] Try to connect the camera with ROS to show RGB, Depth channels
+* [x] Try to visualize the point cloud data
 * [ ] Save and load the point cloud data
