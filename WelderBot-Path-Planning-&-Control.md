@@ -12,13 +12,13 @@ Follow installation instructions on this page: https://ros-planning.github.io/mo
 - Follow this Setup Assistance tutorial: https://ros-planning.github.io/moveit_tutorials/doc/setup_assistant/setup_assistant_tutorial.html
 - Then begin following this tutorial: https://ros-planning.github.io/moveit_tutorials/doc/quickstart_in_rviz/quickstart_in_rviz_tutorial.html
 
-### Universal Robot
-This repository provides ROS support for the universal robots: https://github.com/ros-industrial/universal_robot
+### Universal Robot (Modified version for 2 UR5 arms)
+This repository provides ROS support for the universal robots: https://github.com/olinrobotics/universal_robot
 
-Clone the repository into your catkin workspace, install the dependencies and build it:
+Clone the repository into your catkin workspace and make sure you are working with the `hiro-xamyab` branch. Install the dependencies and build it:
 ```bash
 cd ~/catkin_ws/src/
-git clone https://github.com/ros-industrial/universal_robot.git
+git clone https://github.com/olinrobotics/universal_robot.git
 cd ~/catkin_ws
 catkin_make
 ```
@@ -27,15 +27,15 @@ To test your installation, run your simulated robot in **Gazebo** and fire up th
 
 To bring up the simulated robot in Gazebo, run:
 ```bash
-roslaunch ur_gazebo ur5.launch limited:=true
+roslaunch ur_gazebo xamyab.launch limited:=true
 ```
 For setting up the MoveIt! nodes to allow motion planning run:
 ```bash
-roslaunch ur5_moveit_config ur5_moveit_planning_execution.launch sim:=true limited:=true
+roslaunch xamyab_moveit_config xamyab_moveit_planning_execution.launch sim:=true limited:=true
 ```
 For starting up RViz with a configuration including the MoveIt! Motion Planning plugin run:
 ```bash
-roslaunch ur5_moveit_config moveit_rviz.launch config:=true
+roslaunch xamyab_moveit_config moveit_rviz.launch config:=true
 ```
 
 **NOTE:**
