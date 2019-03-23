@@ -58,5 +58,6 @@ As MoveIt! seems to have difficulties with finding plans for the UR with full jo
 - [x] Change initial position of a UR5 in Gazebo
 - [x] Add another arm to Gazebo
 - [x] Register MoveIt! controller to control both arms
-- [ ] Attach body to the two arms
+- [ ] Attach a body to the two arms
 - [ ] Add environment constraints to MoveIt!
+- [ ] Attach a depth camera
