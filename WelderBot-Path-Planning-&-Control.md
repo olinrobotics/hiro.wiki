@@ -8,6 +8,19 @@
 ### MoveIt!
 Follow installation instructions on this page: https://ros-planning.github.io/moveit_tutorials/doc/getting_started/getting_started.html#download-the-example-code. Please change the word `melodic` to `kinetic` when installing the software, and follow their instructions to create a separate catkin workspace `ws_moveit`.
 
+**Troubleshooting:** If you have any problem related to `pyassimp`, you probably want to download, build and install the `assimp` package from source:  
+
+- Pull the latest version from assimp. https://github.com/assimp/assimp.git and build it.
+```bash
+mkdir build && cd build
+make -j8
+```
+- Make install will copy it to `/usr/local/lib`. 
+```bash
+make install
+```
+- Then go to `/port/PyAssimp` in the source folder and run `python setup.py install`. This should create the necessary files in `/usr/local/lib/python2.7/dist-packages/pyassimp`.
+
 **Tutorials:**
 - Follow this Setup Assistance tutorial: https://ros-planning.github.io/moveit_tutorials/doc/setup_assistant/setup_assistant_tutorial.html
 - Then begin following this tutorial: https://ros-planning.github.io/moveit_tutorials/doc/quickstart_in_rviz/quickstart_in_rviz_tutorial.html
@@ -40,3 +53,10 @@ roslaunch xamyab_moveit_config moveit_rviz.launch config:=true
 
 **NOTE:**
 As MoveIt! seems to have difficulties with finding plans for the UR with full joint limits [-2pi, 2pi], there is a joint_limited version using joint limits restricted to [-pi,pi]. In order to use this joint limited version, simply use the launch file arguments `limited:=true`.
+
+## Next steps:
+- [x] Change initial position of a UR5 in Gazebo
+- [x] Add another arm to Gazebo
+- [x] Register MoveIt! controller to control both arms
+- [] Attach body to the two arms
+- [] Add environment constraints to MoveIt!
