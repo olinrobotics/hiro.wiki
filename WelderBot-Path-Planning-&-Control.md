@@ -61,3 +61,5 @@ As MoveIt! seems to have difficulties with finding plans for the UR with full jo
 - [x] Attach a body to the two arms
 - [ ] Add environment constraints to MoveIt!
 - [ ] Attach a depth camera
+- [ ] Connect two arms with one laptop
+- [ ] Run MoveIt! with real arms
