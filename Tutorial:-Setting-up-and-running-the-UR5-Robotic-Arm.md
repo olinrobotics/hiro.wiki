@@ -16,8 +16,11 @@ If you completed step 0, then **MAKE SURE TO LOG OUT** and **LOG BACK IN** (one 
 
 ## Dependencies + Build
 
-1. Install UR packages   
-`sudo apt-get install ros-kinetic-universal-robot` and `sudo apt-get install ros-kinetic-ur-driver`
+1. Install UR packages
+```bash
+sudo apt-get install ros-kinetic-universal-robot 
+sudo apt-get install ros-kinetic-ur-driver
+```
 
 2. Install `ros-industrial/ur_modern_driver` and `olinrobotics/universal_robot` 
 * Clone [ur_modern_driver](https://github.com/ros-industrial/ur_modern_driver) and [universal_robot](https://github.com/olinrobotics/universal_robot) into your src folder in ROS workspace
@@ -26,7 +29,7 @@ If you completed step 0, then **MAKE SURE TO LOG OUT** and **LOG BACK IN** (one 
 ## Connecting to the Arm
 
 3. Open reverse port 50001 for communication with robot. In a terminal:
-```
+```bash
 sudo ufw disable
 sudo ufw enable
 sudo ufw allow 50001/tcp
@@ -47,7 +50,9 @@ Open another port 50002 if you want to control two robot arms
 ## Running the Arm
 
 6. Launch connection  
-```roslaunch ur_bringup ur5_bringup.launch robot_ip:=IP_OF_THE_ROBOT [reverse_port:=REVERSE_PORT]```  
+```bash
+roslaunch ur_bringup ur5_bringup.launch robot_ip:=IP_OF_THE_ROBOT [reverse_port:=REVERSE_PORT]
+```  
 
 `IP_OF_THE_ROBOT` Check the arm's control panel to verify the robot IP.
 
