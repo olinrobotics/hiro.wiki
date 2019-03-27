@@ -75,7 +75,7 @@ The arm can be controlled either by joint-based behavior through `behaviors_cmd_
 ## UR5 Firmware Update
 If you need to update UR5 firmware to work with the newest ROS packages, please follow the steps below:
 
-- To check the current version of the robot, click on the **About** button in the home screen.
+- To check the current firmware version of the robot, click on the **About** button in the home screen.
 
 - Next, go to this website and download the newer version of the firmware: https://www.universal-robots.com/download/?option=16460#section16459
 
@@ -86,7 +86,7 @@ If you need to update UR5 firmware to work with the newest ROS packages, please 
 Video: https://www.youtube.com/watch?v=-z_0hAgY948
 
 **Notes:**
-- Robot series: CB-Series/CB3 (Polyscope)
+- Robot UR5 series: CB-Series/CB3 (Polyscope)
 - Installing new hardware components may require updating of software. 
 - Backward compatibility is not supported. 
 - Software updates must be done in sequence i.e. 3.2.1, 3.2.2, 3.3.0, 3.3.1, etc.
