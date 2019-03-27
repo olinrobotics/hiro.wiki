@@ -44,7 +44,7 @@ To save a bag file of the point cloud data, run
 ```bash
 rosbag record /kinect2/sd/points
 ```
-To playback the data, create a launch file called "playback.launch" with the following content:
+To playback the data, create a launch file called `playback.launch` with the following content:
 ```
 <launch>
   <!-- Creates a command line argument called file -->
@@ -62,10 +62,10 @@ Open rviz to display the data
 ```bash
 rosrun rviz rviz
 ```
-Click on **add** in the Displays section, click **by topic**, and add the PointCloud2 data. Then, change the **Fixed Frame** to kinect2_ir_optical_frame.
+Click on **add** in the Displays section, click **by topic**, and add the PointCloud2 data. Then, change the **Fixed Frame** to `kinect2_ir_optical_frame`.
 
 ## Next steps
 * [x] Visualize the data through rviz to check the ROS nodes (without writing code) 
 * [x] Try to connect the camera with ROS to show RGB, Depth channels
 * [x] Try to visualize the point cloud data
-* [ ] Save and load the point cloud data
+* [x] Save and load the point cloud data
