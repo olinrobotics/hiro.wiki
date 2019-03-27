@@ -39,6 +39,27 @@ roslaunch kinect2_bridge kinect2_bridge.launch
 ```
 If the `roslaunch` throws errors, it'd probably have some issues with your graphic card driver. First, search for **Software Update** application and update your Ubuntu. Next, go to **Setting > Software Sources** and click on **Additional Drivers** tab. Wait until it loads all the drivers, and then choose the NVIDIA driver option. Click **Apply** and then restart your laptop. Finally, re-run `roslaunch kinect2_bridge kinect2_bridge.launch`.
 
+### Saving and Loading Point Cloud Data
+To save a bag file of the point cloud data, run
+```bash
+rosbag record /kinect2/sd/points
+```
+To playback the data, create a launch file called "playback.launch" with the following content:
+```
+<launch>
+  <!-- Creates a command line argument called file -->
+  <arg name="file"/>
+
+  <!-- Run the rosbag play as a node with the file argument -->
+  <node name="rosbag" pkg="rosbag" type="play" args="--loop $(arg file)" output="screen"/>
+</launch>
+```
+Open rviz
+```bash
+rosrun rviz rviz
+```
+Click on **add** in the Displays section, click **by topic**, and add the PointCloud2 data.
+
 ## Next steps
 * [x] Visualize the data through rviz to check the ROS nodes (without writing code) 
 * [x] Try to connect the camera with ROS to show RGB, Depth channels
