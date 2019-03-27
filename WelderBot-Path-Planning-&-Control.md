@@ -5,8 +5,33 @@
 ### Overview
 **Gazebo** is a simulator and it doesn't do any motion planning. ROS is the middleware that allows Gazebo to talk to other software. **MoveIt!** is a motion planning framework that uses ROS to talk to Gazebo.
 
+### Gazebo
+When installing ROS Kinetic full version, you'd already get Gazebo. However, we need Gazebo9 to avoid this error, [spawn_model -J initial joint positions not working #93](https://github.com/ros-simulation/gazebo_ros_pkgs/issues/93) (basically the bug is that we cannot set initial positions for the joints using the -J argument in the launch file)
+1. Setup your computer to accept software from packages.osrfoundation.org.
+```bash
+sudo sh -c 'echo "deb http://packages.osrfoundation.org/gazebo/ubuntu-stable `lsb_release -cs` main" > /etc/apt/sources.list.d/gazebo-stable.list'
+```
+
+You can check to see if the file was written correctly. For example, in Ubuntu Xenial, you can type:
+```bash
+cat /etc/apt/sources.list.d/gazebo-stable.list
+
+# you'd get this result
+deb http://packages.osrfoundation.org/gazebo/ubuntu-stable xenial main
+```
+
+2. Setup keys
+```bash
+wget http://packages.osrfoundation.org/gazebo.key -O - | sudo apt-key add -
+```
+
+3. Install Gazebo9.
+```bash
+sudo apt-get install ros-kinetic-gazebo9-ros-pkgs ros-kinetic-gazebo9-ros-control                      
+```
+
 ### MoveIt!
-Follow installation instructions on this page: https://ros-planning.github.io/moveit_tutorials/doc/getting_started/getting_started.html#download-the-example-code. Please change the word `melodic` to `kinetic` when installing the software, and follow their instructions to create a separate catkin workspace `ws_moveit`.
+Follow installation instructions on this page: https://ros-planning.github.io/moveit_tutorials/doc/getting_started/getting_started.html#download-the-example-code. Please change the word `melodic` to `kinetic` when installing the software, and follow their instructions to create a **separate** catkin workspace `ws_moveit`.
 
 **Troubleshooting:** If you have any problem related to `pyassimp`, you probably want to download, build and install the `assimp` package from source:  
 
@@ -54,9 +79,6 @@ roslaunch xamyab_moveit_config moveit_rviz.launch config:=true
 **NOTE:**
 As MoveIt! seems to have difficulties with finding plans for the UR with full joint limits [-2pi, 2pi], there is a joint_limited version using joint limits restricted to [-pi,pi]. In order to use this joint limited version, simply use the launch file arguments `limited:=true`.
 
-```
-sudo apt-get install ros-kinetic-gazebo9-ros-pkgs ros-kinetic-gazebo9-ros-control                      
-```
 ## Next steps:
 - [x] Change initial position of a UR5 in Gazebo
 - [x] Add another arm to Gazebo
@@ -64,5 +86,5 @@ sudo apt-get install ros-kinetic-gazebo9-ros-pkgs ros-kinetic-gazebo9-ros-contro
 - [x] Attach a body to the two arms
 - [ ] Add environment constraints to MoveIt!
 - [ ] Attach a depth camera
-- [ ] Connect two arms with one laptop
+- [x] Connect two arms with one laptop
 - [ ] Run MoveIt! with real arms
