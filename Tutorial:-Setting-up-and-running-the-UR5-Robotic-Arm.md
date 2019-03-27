@@ -70,9 +70,11 @@ The arm can be controlled either by joint-based behavior through `behaviors_cmd_
 ## UR5 Firmware Update
 If you need to update UR5 firmware to work with the newest ROS packages, please follow the steps below:
 
-- Go to this website and download the newer version of the firmware: https://www.universal-robots.com/download/?option=16460#section16459
+- To check the current version of the robot, click on the **About** button in the home screen.
 
-- Then, copy the downloaded file to a USB stick and insert the USB stick to the control panel. Click on **Setup Robot > Update Robot** and choose the file. Finally click **Update**.
+- Next, go to this website and download the newer version of the firmware: https://www.universal-robots.com/download/?option=16460#section16459
+
+- Then, copy the downloaded file to a USB stick and insert the USB stick to the control panel. Click on **Setup Robot > Update Robot** and choose the file. Next, click **Update** and wait until it reboots.
 
 - After the reboot, please make sure to go to **Initialization Screen** and click **Start** to update joint firmware.
 
