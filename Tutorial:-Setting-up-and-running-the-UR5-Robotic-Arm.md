@@ -76,7 +76,7 @@ If you need to update UR5 firmware to work with the newest ROS packages, please 
 
 - Then, copy the downloaded file to a USB stick and insert the USB stick to the control panel. Click on **Setup Robot > Update Robot** and choose the file. Next, click **Update** and wait until it reboots.
 
-- After the reboot, please make sure to go to **Initialization Screen** and click **Start** to update joint firmware.
+- After the reboot, please make sure to go to the **Initialization Screen** and click **Start** to update joint firmware.
 
 Video: https://www.youtube.com/watch?v=-z_0hAgY948
 
