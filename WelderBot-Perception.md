@@ -54,7 +54,11 @@ To playback the data, create a launch file called "playback.launch" with the fol
   <node name="rosbag" pkg="rosbag" type="play" args="--loop $(arg file)" output="screen"/>
 </launch>
 ```
-Open rviz
+Run the file with the full directory name
+```bash
+roslaunch playback.launch file:=/ROS.bag
+```
+Open rviz to display the data
 ```bash
 rosrun rviz rviz
 ```
