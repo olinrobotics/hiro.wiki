@@ -89,7 +89,7 @@ Video: https://www.youtube.com/watch?v=-z_0hAgY948
 - Robot series: CB-Series/CB3 (Polyscope)
 - Installing new hardware components may require updating of software. 
 - Backward compatibility is not supported. 
-- Software updates must be done in steps i.e. 3.2.1, 3.2.2, 3.3.0, 3.3.1, etc.
+- Software updates must be done in sequence i.e. 3.2.1, 3.2.2, 3.3.0, 3.3.1, etc.
 
 ***
 
