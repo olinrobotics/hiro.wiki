@@ -54,6 +54,9 @@ roslaunch xamyab_moveit_config moveit_rviz.launch config:=true
 **NOTE:**
 As MoveIt! seems to have difficulties with finding plans for the UR with full joint limits [-2pi, 2pi], there is a joint_limited version using joint limits restricted to [-pi,pi]. In order to use this joint limited version, simply use the launch file arguments `limited:=true`.
 
+```
+sudo apt-get install ros-kinetic-gazebo9-ros-pkgs ros-kinetic-gazebo9-ros-control                      
+```
 ## Next steps:
 - [x] Change initial position of a UR5 in Gazebo
 - [x] Add another arm to Gazebo
