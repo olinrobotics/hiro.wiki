@@ -62,7 +62,7 @@ Open rviz to display the data
 ```bash
 rosrun rviz rviz
 ```
-Click on **add** in the Displays section, click **by topic**, and add the PointCloud2 data.
+Click on **add** in the Displays section, click **by topic**, and add the PointCloud2 data. Then, change the **Fixed Frame** to kinect2_ir_optical_frame.
 
 ## Next steps
 * [x] Visualize the data through rviz to check the ROS nodes (without writing code) 
