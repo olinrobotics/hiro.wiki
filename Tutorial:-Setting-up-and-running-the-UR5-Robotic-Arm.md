@@ -19,9 +19,9 @@ If you completed step 0, then **MAKE SURE TO LOG OUT** and **LOG BACK IN** (one 
 1. Install UR packages   
 `sudo apt-get install ros-kinetic-universal-robot` and `sudo apt-get install ros-kinetic-ur-driver`
 
-2. Install `ur_modern_driver`  
-* Clone [universal_robot](https://github.com/ros-industrial/universal_robot) into your src folder in ROS workspace
-* Go back to the catkin_ws folder and `catkin_make` to install it
+2. Install `ros-industrial/ur_modern_driver` and `olinrobotics/universal_robot` 
+* Clone [ur_modern_driver](https://github.com/ros-industrial/ur_modern_driver) and [universal_robot](https://github.com/olinrobotics/universal_robot) into your src folder in ROS workspace
+* Go back to the catkin_ws folder and `catkin_make` to install both packages
 
 ## Connecting to the Arm
 
@@ -51,19 +51,38 @@ Open another port 50002 if you want to control two robot arms
 
 `IP_OF_THE_ROBOT` Check the arm's control panel to verify the robot IP.
 
-`REVERSE_PORT` reverse port is the port you open in Step 3: 50001 or 50002
+`REVERSE_PORT` reverse port is the port you open in Step 3: either 50001 or 50002
 
-Currently, the IPs are: `10.42.0.175` and `10.42.0.54`
+Currently, the IPs are: `10.42.1.175` and `10.42.0.54`
 
 7. Test command  
 `rosrun ur_driver test_move.py`  
 **PLEASE MAKE SURE THE ARM IS CLEAR BEFORE MOVING**
 
 8. Launch ROS topic  
-`rosrun hiro ur5_arm_node.py _robot_ip:=10.42.0.54`  
+
+**One robotic arm:**
+
+`rosrun hiro ur5_arm_node.py robot_ip:=10.42.0.54`  
 **PLEASE MAKE SURE THE ARM IS CLEAR BEFORE MOVING**  
 The arm can be controlled either by joint-based behavior through `behaviors_cmd_%arm_name` or by xyz coordinates through `coordinates_cmd%arm_name` For a complete example about how to control the arm, please reference [this code](https://github.com/olinrobotics/hiro/blob/master/hiro_archive/Spring_2018_Project_Gemini/Planning/path_planner.py).
 
+## UR5 Firmware Update
+If you need to update UR5 firmware to work with the newest ROS packages, please follow the steps below:
+
+- Go to this website and download the newer version of the firmware: https://www.universal-robots.com/download/?option=16460#section16459
+
+- Then, copy the downloaded file to a USB stick and insert the USB stick to the control panel. Click on **Setup Robot > Update Robot** and choose the file. Finally click **Update**.
+
+- After the reboot, please make sure to go to **Initialization Screen** and click **Start** to update joint firmware.
+
+Video: https://www.youtube.com/watch?v=-z_0hAgY948
+
+**Notes:**
+- Robot series: CB-Series/CB3 (Polyscope)
+- Installing new hardware components may require updating of software. 
+- Backward compatibility is not supported. 
+- Software updates must be done in steps i.e. 3.2.1, 3.2.2, 3.3.0, 3.3.1, etc.
 
 ***
 
