@@ -6,7 +6,7 @@
 **Gazebo** is a simulator and it doesn't do any motion planning. ROS is the middleware that allows Gazebo to talk to other software. **MoveIt!** is a motion planning framework that uses ROS to talk to Gazebo.
 
 ### Gazebo
-When installing ROS Kinetic full version, you'd already get Gazebo. However, we need Gazebo9 to avoid this error, [spawn_model -J initial joint positions not working #93](https://github.com/ros-simulation/gazebo_ros_pkgs/issues/93) (basically the bug is that we cannot set initial positions for the joints using the -J argument in the launch file)
+When installing ROS Kinetic full version, you'd already get Gazebo. However, we need Gazebo9 to avoid this error, [spawn_model -J initial joint positions not working #93](https://github.com/ros-simulation/gazebo_ros_pkgs/issues/93) (basically the bug is that we cannot set initial positions for the joints for our simulated robot using the -J argument in the launch file)
 1. Setup your computer to accept software from packages.osrfoundation.org.
 ```bash
 sudo sh -c 'echo "deb http://packages.osrfoundation.org/gazebo/ubuntu-stable `lsb_release -cs` main" > /etc/apt/sources.list.d/gazebo-stable.list'
