@@ -19,7 +19,7 @@
 - [OpenCV](/olinrobotics/HIRo/wiki/Tutorial:-OpenCV)
 
 6. Tutorial: Depth Camera
-- [RealSense Camera](https://github.com/olinrobotics/HIRo/wiki/Install-ROS-Wrapper-2.0-for-Intel-RealSense-Devices)
+- [RealSense Camera](https://github.com/olinrobotics/hiro/wiki/Tutorial:-Install-ROS-Wrapper-2.0-for-Intel-RealSense-Devices)
 
 7. Tutorial: Motion in ROS
 - [URDF](/olinrobotics/HIRo/wiki/Tutorial:-Creating-a-URDF-For-Your-Robot)
