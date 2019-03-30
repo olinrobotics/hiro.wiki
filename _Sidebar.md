@@ -1,7 +1,6 @@
-1. WelderBot Wiki:
-- [WelderBot Perception](/olinrobotics/HIRo/wiki/WelderBot-Perception)
-- [WelderBot Path Planning & Control](/olinrobotics/HIRo/wiki/WelderBot-Path-Planning-&-Control)
-- [WelderBot Mechanical](/olinrobotics/HIRo/wiki/WelderBot-Mechanical)
+1. Active Project Wiki:
+- [Xamyab Perception](/olinrobotics/HIRo/wiki/Xamyab -Perception)
+- [Xamyab Path Planning & Control](/olinrobotics/HIRo/wiki/Xamyab-Path-Planning-&-Control)
 
 2. Tutorial: Setup and Installation
 - [ROS](/olinrobotics/HIRo/wiki/Tutorial:-ROS)
