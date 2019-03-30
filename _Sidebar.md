@@ -1,4 +1,4 @@
-1. Active Project Wiki:
+1. Active Project:
 - [Xamyab Perception](/olinrobotics/HIRo/wiki/Xamyab-Perception)
 - [Xamyab Path Planning & Control](/olinrobotics/HIRo/wiki/Xamyab-Path-Planning-&-Control)
 
