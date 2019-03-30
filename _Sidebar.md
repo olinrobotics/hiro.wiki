@@ -1,5 +1,5 @@
 1. Active Project Wiki:
-- [Xamyab Perception](/olinrobotics/HIRo/wiki/Xamyab -Perception)
+- [Xamyab Perception](/olinrobotics/HIRo/wiki/Xamyab-Perception)
 - [Xamyab Path Planning & Control](/olinrobotics/HIRo/wiki/Xamyab-Path-Planning-&-Control)
 
 2. Tutorial: Setup and Installation
