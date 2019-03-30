@@ -1,11 +1,9 @@
-# WelderBot Path Planning & Control
+# Installation
 
-## Installation
-
-### Overview
+## Overview
 **Gazebo** is a simulator and it doesn't do any motion planning. ROS is the middleware that allows Gazebo to talk to other software. **MoveIt!** is a motion planning framework that uses ROS to talk to Gazebo.
 
-### Gazebo
+## Gazebo
 When installing ROS Kinetic full version, you'd already get Gazebo. However, we need Gazebo9 to avoid this error, [spawn_model -J initial joint positions not working #93](https://github.com/ros-simulation/gazebo_ros_pkgs/issues/93) (basically the bug is that we cannot set initial positions for the joints for our simulated robot using the -J argument in the launch file)
 1. Setup your computer to accept software from packages.osrfoundation.org.
 ```bash
@@ -30,7 +28,7 @@ wget http://packages.osrfoundation.org/gazebo.key -O - | sudo apt-key add -
 sudo apt-get install ros-kinetic-gazebo9-ros-pkgs ros-kinetic-gazebo9-ros-control                      
 ```
 
-### MoveIt!
+## MoveIt!
 Follow installation instructions on this page: https://ros-planning.github.io/moveit_tutorials/doc/getting_started/getting_started.html#download-the-example-code. Please change the word `melodic` to `kinetic` when installing the software, and follow their instructions to create a **separate** catkin workspace `ws_moveit`.
 
 **Troubleshooting:** If you have any problem related to `pyassimp`, you probably want to download, build and install the `assimp` package from source:  
@@ -50,7 +48,7 @@ make install
 - Follow this Setup Assistance tutorial: https://ros-planning.github.io/moveit_tutorials/doc/setup_assistant/setup_assistant_tutorial.html
 - Then begin following this tutorial: https://ros-planning.github.io/moveit_tutorials/doc/quickstart_in_rviz/quickstart_in_rviz_tutorial.html
 
-### Universal Robot (Modified version for 2 UR5 arms)
+## Universal Robot (Modified version for 2 UR5 arms)
 This repository provides ROS support for the universal robots: https://github.com/olinrobotics/universal_robot
 
 Clone the repository into your catkin workspace and make sure you are working with the `hiro-xamyab` branch. Install the dependencies and build it:
@@ -79,7 +77,7 @@ roslaunch xamyab_moveit_config moveit_rviz.launch config:=true
 **NOTE:**
 As MoveIt! seems to have difficulties with finding plans for the UR with full joint limits [-2pi, 2pi], there is a joint_limited version using joint limits restricted to [-pi,pi]. In order to use this joint limited version, simply use the launch file arguments `limited:=true`.
 
-## Next steps:
+# Next steps:
 - [x] Change initial position of a UR5 in Gazebo
 - [x] Add another arm to Gazebo
 - [x] Register MoveIt! controller to control both arms
