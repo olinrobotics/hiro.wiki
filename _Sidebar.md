@@ -8,8 +8,8 @@
 - [Dependencies](/olinrobotics/HIRo/wiki/Tutorial:-Install-Dependencies)
 
 3. Tutorial: Working with the Arms
-- [ST-R17](/olinrobotics/HIRo/wiki/Tutorial:-Setting-up-and-running-the-ST-17-Robotic-Arm)
 - [UR5](/olinrobotics/HIRo/wiki/Tutorial:-Setting-up-and-running-the-UR5-Robotic-Arm)
+- [ST-R17 (Edwin)](/olinrobotics/HIRo/wiki/Tutorial:-Setting-up-and-running-the-ST-17-Robotic-Arm)
 
 4. Tutorial: Robotiq Adaptive Gripper
 - [2F-140 Gripper](https://github.com/olinrobotics/hiro/wiki/Tutorial:-Setting-up-the-Robotiq-2F-140-Gripper)
