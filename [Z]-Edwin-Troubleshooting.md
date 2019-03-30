@@ -43,4 +43,5 @@ Are you a member of "dialout"? If not:
 * In certain positions, Edwin will fail to complete startup calibration sequence (see picture as example). Failure to calibrate is defined as Edwin crashing into himself upon trying to complete the calibration sequence. 
 *Basically, remember to keep Edwin in a roughly 90 degree angle position when calibrating, as this method will definitely succeed without problems.
 ![calib_fail_pic](https://github.com/olinrobotics/edwin/blob/master/images/EdwinCalibFail.JPG)
+
 *This Github page is currently under construction. Last edited on 2/24/17 by [C.Novak](https://github.com/ConnorNovak)*
