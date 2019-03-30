@@ -1,1 +1,0 @@
-# WelderBot Mechanical
