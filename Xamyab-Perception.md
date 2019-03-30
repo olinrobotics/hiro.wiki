@@ -1,5 +1,3 @@
-# WelderBot Perception
-
 ## Installation
 Install these packages to use the Kinect for XBox One camera.
 
