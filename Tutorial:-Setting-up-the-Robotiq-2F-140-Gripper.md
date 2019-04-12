@@ -52,7 +52,7 @@ Now you can run the following command to find out which port the controller is c
 dmesg | grep tty
 ```
 
-** Before moving on to Step 3, make sure the gripper is properly connected!!!**
+**Before moving on to Step 3, make sure the gripper is properly connected!!!**
 
 **Step 3** Run driver node
 
