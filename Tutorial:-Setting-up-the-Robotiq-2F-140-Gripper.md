@@ -22,7 +22,7 @@ At this point you should see the red LED on the gripper steadily on.
 Install the following dependencies:
 Modbus:
 ```
-pip install pymodbus
+sudo pip install pymodbus
 ```
 EtherCAT soem library
 ```
