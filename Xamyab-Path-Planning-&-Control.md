@@ -85,4 +85,4 @@ As MoveIt! seems to have difficulties with finding plans for the UR with full jo
 - [ ] Add environment constraints to MoveIt!
 - [ ] Attach a depth camera
 - [x] Connect two arms with one laptop
-- [ ] Run MoveIt! with real arms
+- [x] Run MoveIt! with real arms
