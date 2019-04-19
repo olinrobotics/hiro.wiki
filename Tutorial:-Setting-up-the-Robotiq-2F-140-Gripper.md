@@ -45,7 +45,7 @@ catkin_make
 
 First run the command below to give you control over the serial port:
 ```
-usermod -a -G dialout YOURUSERNAME
+sudo usermod -a -G dialout YOURUSERNAME
 ```
 Now you can run the following command to find out which port the controller is connected:
 ```
