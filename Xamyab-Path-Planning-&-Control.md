@@ -63,22 +63,29 @@ To test your installation, run your simulated robot in **Gazebo** and fire up th
 
 To bring up the simulated robot in Gazebo, run:
 ```bash
-roslaunch ur_gazebo xamyab.launch limited:=true
+roslaunch ur_gazebo xamyab.launch grippers:=3
 ```
+
+grippers:=GRIPPER_CODE determines the number of grippers we want to use. GRIPPERS_CODE:
+- 0 = No gripper
+- 1 = Gripper for left arm only
+- 2 = Gripper for right arm only
+- 3 = Grippers for both arms
+
 For setting up the MoveIt! nodes to allow motion planning run:
 ```bash
-roslaunch xamyab_moveit_config xamyab_moveit_planning_execution.launch sim:=true limited:=true
+roslaunch xamyab_moveit_config xamyab_moveit_planning_execution.launch
 ```
 For starting up RViz with a configuration including the MoveIt! Motion Planning plugin run:
 ```bash
-roslaunch xamyab_moveit_config moveit_rviz.launch config:=true
+roslaunch xamyab_moveit_config moveit_rviz.launch
 ```
 
 **NOTE:**
 As MoveIt! seems to have difficulties with finding plans for the UR with full joint limits [-2pi, 2pi], there is a joint_limited version using joint limits restricted to [-pi,pi]. In order to use this joint limited version, simply use the launch file arguments `limited:=true`.
 
 # Next steps:
-- [x] Change initial position of a UR5 in Gazebo
+- [x] Change the initial position of a UR5 in Gazebo
 - [x] Add another arm to Gazebo
 - [x] Register MoveIt! controller to control both arms
 - [x] Attach a body to the two arms
@@ -86,3 +93,6 @@ As MoveIt! seems to have difficulties with finding plans for the UR with full jo
 - [ ] Attach a depth camera
 - [x] Connect two arms with one laptop
 - [x] Run MoveIt! with real arms
+- [x] Attach grippers to MoveIt! and Gazebo
+- [ ] Work with the real gripper
+- [ ] Write python scripts to control everything
