@@ -23,7 +23,12 @@ deb http://packages.osrfoundation.org/gazebo/ubuntu-stable xenial main
 wget http://packages.osrfoundation.org/gazebo.key -O - | sudo apt-key add -
 ```
 
-3. Install Gazebo9.
+3. Update
+```bash
+sudo apt-get update
+```
+
+4. Install Gazebo9.
 ```bash
 sudo apt-get install ros-kinetic-gazebo9-ros-pkgs ros-kinetic-gazebo9-ros-control                      
 ```
