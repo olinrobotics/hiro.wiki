@@ -2,7 +2,7 @@
 Install these packages to use the Kinect for XBox One camera.
 
 ## lifreenect2
-Clone this repository (anywhere but NOT inside your `catkin_ws`) and follow the instructions in `README`. You can skip all the optional installations: https://github.com/OpenKinect/libfreenect2
+Clone this repository (anywhere but NOT inside your `catkin_ws/src`) and follow the instructions in `README`. You can skip all the optional installations: https://github.com/OpenKinect/libfreenect2
 
 To check your installation, go to `libfreenect2/build/` and try
 ```bash
