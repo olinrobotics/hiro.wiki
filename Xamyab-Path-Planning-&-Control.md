@@ -23,7 +23,7 @@ deb http://packages.osrfoundation.org/gazebo/ubuntu-stable xenial main
 wget http://packages.osrfoundation.org/gazebo.key -O - | sudo apt-key add -
 ```
 
-3. Update
+3. Update Debian package
 ```bash
 sudo apt-get update
 ```
@@ -53,7 +53,7 @@ make install
 - Follow this Setup Assistance tutorial: https://ros-planning.github.io/moveit_tutorials/doc/setup_assistant/setup_assistant_tutorial.html
 - Then begin following this tutorial: https://ros-planning.github.io/moveit_tutorials/doc/quickstart_in_rviz/quickstart_in_rviz_tutorial.html
 
-## Universal Robot (Modified version for 2 UR5 arms)
+## Universal Robot (Modified version to work with 2 UR5 arms)
 This repository provides ROS support for the universal robots: https://github.com/olinrobotics/universal_robot
 
 Clone the repository into your catkin workspace and make sure you are working with the `hiro-xamyab` branch. Install the dependencies and build it:
