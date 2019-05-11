@@ -60,6 +60,15 @@ Clone the repository into your catkin workspace and make sure you are working wi
 ```bash
 cd ~/catkin_ws/src/
 git clone https://github.com/olinrobotics/universal_robot.git
+```
+
+Before running `catkin_make`, make sure to install all missing packages:
+```bash
+rosdep install --from-paths src --ignore-src -r -y
+```
+
+Finally, run `catkin_make`:
+```bash
 cd ~/catkin_ws
 catkin_make
 ```
