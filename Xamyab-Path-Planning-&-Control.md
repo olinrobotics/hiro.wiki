@@ -88,7 +88,7 @@ grippers:=GRIPPER_CODE determines the number of grippers we want to use. GRIPPER
 
 For setting up the MoveIt! nodes to allow motion planning run:
 ```bash
-roslaunch xamyab_moveit_config xamyab_moveit_planning_execution.launch
+roslaunch xamyab_moveit_config xamyab_moveit_planning_execution.launch grippers:=3
 ```
 For starting up RViz with a configuration including the MoveIt! Motion Planning plugin run:
 ```bash
