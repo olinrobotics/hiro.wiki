@@ -8,7 +8,7 @@ Use Pycharm when you work on a big project with multiple connected files. If you
 
 ## Installations
 #### Getting Pycharm 
-1. First download the JetBrains Toolbox: https://www.jetbrains.com/toolbox/app/.
+1. First download the JetBrains toolbox: https://www.jetbrains.com/toolbox/app/.
 2. While waiting for the download, create a student account for JetBrains with your student email: https://www.jetbrains.com/student/.
 3. Check your mailbox and verify your account.
 4. Install JetBrains toolbox, sign in with your created account and download **Pycharm Professional**.
@@ -30,8 +30,6 @@ Go to `File > Settings > Keymap` and type **close** in the search bar inside the
 * `ctrl + R`: replace text in a file
 * `ctrl + shift + F`: find text in a project, module, directory or scope (will not search for file names)
 * `ctrl + shift + N`: look for files with a specific name
-
-Now, you're a pro Pycharm user!
 
 7. Font-size: the default font size is quite small. In order to change it, you can go to `File > Settings > Editor > Fonts` and update the size to 16.
 
