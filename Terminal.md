@@ -1,6 +1,15 @@
 ## About terminal in Linux
 With Linux terminal, you can run commands to accomplish some tasks. The terminal can be used to execute scripts, install software packages or handle basic tasks like moving, copying and removing files. This tutorial will show you some basic usage of the terminal. 
 
+## Basic hotkeys:
+```
+ctrl + alt + T: open terminal
+ctrl + shilf + c: copy text
+ctrl + shilf + v: paste text
+ctrl + c: terminate an execution/a process/a running script
+ctrl + z: shunt an execution into the background, suspended
+```
+
 ## Basic commands in terminal
 First, to open a terminal in Ubuntu, you can either search for **Terminal** or press `ctrl + alt + T`. You can open multiple terminal instances at once.
 
@@ -28,7 +37,7 @@ To open the folder you created, type `cd <folder_name>`
 $ cd tutorial
 ```
 
-To go back to the previous folder, type `cd ..`. Please make sure you go back to the `tutorial` folder before continuing the tutorial, e.g. `cd tutorial`.
+To go back to the previous folder, type `cd ..`. Please make sure you go back to the `tutorial` folder before continuing the tutorial, i.e. `cd tutorial`.
 
 In the tutorial folder, type `touch <file_name>` to create a file. Here, we'll name it `text-file`. Type `ls` to check if the file was created.
 ```bash
