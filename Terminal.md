@@ -1,5 +1,17 @@
+## What is a terminal in Linux
+
+## Basic commands in terminal
+- Open terminal
+- pwd
+- ls
+- cd
+- mkdir
+- nano
+- touch
+- nautilus .
+
 ## Install Terminator
-Just press `ctrl + alt + T` on your keyboard to open Terminal. When it opens, run the commands below:
+Press `ctrl + alt + T` to open Terminal, and run the commands below:
 ```bash
 sudo apt-get update
 sudo apt-get install terminator
