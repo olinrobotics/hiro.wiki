@@ -30,7 +30,7 @@ $ cd tutorial
 
 To go back to the previous folder, type `cd ..`. Please make sure you go back to the `tutorial` folder before continuing the tutorial, e.g. `cd tutorial`.
 
-In the tutorial folder, type `touch <file_name>` to create a file. We'll name it `text-file`. Type `ls` to check if the file was created.
+In the tutorial folder, type `touch <file_name>` to create a file. Here, we'll name it `text-file`. Type `ls` to check if the file was created.
 ```bash
 $ touch text-file
 $ ls
