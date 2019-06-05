@@ -1,20 +1,90 @@
-## What is a terminal in Linux
+## About terminal in Linux
+With Linux terminal, you can run commands to accomplish some tasks. The terminal can be used to execute scripts, install software packages or handle basic tasks like moving, copying and removing files. This tutorial will show you some basic usage of the terminal. 
 
 ## Basic commands in terminal
-- Open terminal
-- pwd
-- ls
-- cd
-- mkdir
-- nano
-- touch
-- nautilus .
+First, to open a terminal in Ubuntu, you can either search for **Terminal** or press `ctrl + alt + T`. You can open multiple terminal instances at once.
 
-## Install Terminator
-Press `ctrl + alt + T` to open Terminal, and run the commands below:
+In the terminal, type `pwd` to see the path of your directory.
 ```bash
-sudo apt-get update
-sudo apt-get install terminator
+$ pwd
+/home/username
 ```
 
-## Shortkeys in Terminator
+Next, type `ls` to see all files and folders within your directory
+```bash
+$ ls
+Downloads         Pictures          Templates      Videos
+Desktop           examples.desktop  Public         
+Documents         Music             shared-drives  
+```
+
+Let's create a folder by using the `mkdir <folder_name>` command. You can name it anything you want, but in this tutorial we will use `tutorial`
+```bash
+$ mkdir tutorial
+```
+
+To open the folder you created, type `cd <folder_name>`
+```bash
+$ cd tutorial
+```
+
+To go back to the previous folder, type `cd ..`. Please make sure you go back to the `tutorial` folder before continuing the tutorial, e.g. `cd tutorial`.
+
+In the tutorial folder, type `touch <file_name>` to create a file. We'll name it `text-file`. Type `ls` to check if the file was created.
+```bash
+$ touch text-file
+$ ls
+text-file
+```
+
+To open the file, we have some options:
+- Open using a default text editor.
+```bash
+$ gedit text-file
+```
+- Open using nano. (recommended)
+```bash
+$ nano text-file
+```
+- If you already installed [Atom](https://atom.io/). (recommended)
+```bash
+$ atom text-file
+```
+- Open using `vim` (for advanced users only). To exit, press `Esc` and type `:q!` to quit without saving.
+```bash
+$ vi text-file
+```
+
+To open the current directory in File Browser, we can use `nautilus`. Note that the period `.` tells it to open the current directory (same when you do `atom .` or `pycharm .` in future tutorials):
+```bash
+$ nautilus .
+```
+
+Sometimes, you need admin (root, superuser) permission to execute a command. To do so, add `sudo` in front. For example, to install the `git` package, you need `sudo`:
+```bash
+$ sudo apt install git
+```
+
+#### Summary:
+```bash
+$ pwd
+$ ls
+$ mkdir <folder_name>
+$ cd <folder_name>
+$ cd ..
+$ touch <file_name>
+$ gedit/nano/atom/vi <file_name>
+$ nautilus .
+$ sudo <command>
+```
+
+## Terminator - a better terminal!
+
+#### Installation
+Press `ctrl + alt + T` to open Terminal, and run the commands below:
+```bash
+$ sudo apt-get update
+$ sudo apt-get install terminator
+```
+
+#### Shortkeys in Terminator
