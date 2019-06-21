@@ -1,1 +1,1 @@
-If you need help, come find Kevin Zhang kevin.zhang@students.olin.edu or Khang Vu minhkhang.vu@students.olin.edu
+If you need help, come find Khang Vu minhkhang.vu@students.olin.edu
