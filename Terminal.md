@@ -46,6 +46,11 @@ $ ls
 text-file
 ```
 
+To print out the content of the file, we use `cat`
+```bash
+$ cat text-file
+```
+
 To open the file, we have some options:
 - Open using a default text editor.
 ```bash
@@ -82,6 +87,7 @@ $ mkdir <folder_name>
 $ cd <folder_name>
 $ cd ..
 $ touch <file_name>
+$ cat <file_name>
 $ gedit/nano/atom/vi <file_name>
 $ nautilus .
 $ sudo <command>
