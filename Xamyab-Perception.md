@@ -37,8 +37,23 @@ roslaunch kinect2_bridge kinect2_bridge.launch
 ```
 If the `roslaunch` throws errors, it'd probably have some issues with your graphic card driver. First, search for **Software Update** application and update your Ubuntu. Next, go to **Setting > Software Sources** and click on **Additional Drivers** tab. Wait until it loads all the drivers, and then choose the NVIDIA driver option. Click **Apply** and then restart your laptop. Finally, re-run `roslaunch kinect2_bridge kinect2_bridge.launch`.
 
-## Saving and Loading Point Cloud Data
-To save a bag file of the point cloud data, run
+# Kinect with ROS
+
+## ROS Topics for the Kinect
+To display ROS topics for the Kinect, run
+```bash
+rostopic
+```
+
+Kinect ROS topics start with `/kinect2`. Such examples include
+- /kinect2/sd/image_depth_rect
+- /kinect2/hd/image_color
+- /kinect2/hd/points
+
+If no Kinect ROS topics appear, check if `roslaunch` is throwing errors.
+
+## Saving and Loading PointCloud Data
+To save a bag file of the PointCloud data, run
 ```bash
 rosbag record /kinect2/sd/points
 ```
@@ -62,8 +77,20 @@ rosrun rviz rviz
 ```
 Click on **add** in the Displays section, click **by topic**, and add the PointCloud2 data. Then, change the **Fixed Frame** to `kinect2_ir_optical_frame`.
 
-# Next steps
-* [x] Visualize the data through rviz to check the ROS nodes (without writing code) 
-* [x] Try to connect the camera with ROS to show RGB, Depth channels
-* [x] Try to visualize the point cloud data
-* [x] Save and load the point cloud data
+# HIRO_Perception Class
+
+The HIRO Perception Class is designed to obtain color, depth, and PointCloud data from any type of camera. 
+
+## Implementation
+
+From the list of rostopics for the current camera being used, pick a depth, color, and PointCloud subscriber as parameters for the Perception class. 
+
+```python
+perception = Perception(DepthSubscriber,ColorSubscriber,PointCloudSubscriber)
+```
+
+Then run the Perception class method `run()` to collect and show the color, depth, and PointCloud data.
+
+```python
+perception.run()
+```
