@@ -1,8 +1,20 @@
 # Atom
 ## What is Atom?
+Atom is a light-weight text editor that provides a user-friendly GUI for coding projects. It has many addons packages that can turn Atom into a smart programming environment in different languages (Python, HTML/CSS, Ruby,etc). 
 
 ## Installation
-https://atom.io/
+Go to https://atom.io/ and download the `.deb` (Linux) installation file.
+
+## Usage
+To open a file using Atom in [terminal](https://github.com/olinrobotics/hiro/wiki/Tutorial:-Linux-Terminal) (without the `$` sign)
+```bash
+$ atom <file_name>
+```
+
+To open the current folder using Atom in terminal:
+```bash
+$ atom .
+```
 
 # Pycharm
 ## What is Pycharm?
@@ -10,8 +22,9 @@ PyCharm is an integrated development environment (IDE) for the Python programmin
 
 Pycharm is one of many IDEs developed by JetBrains. JetBrains offers students free premium access to all their IDEs, which is a great opportunity to learn and get used to the IDE interface. 
 
-# When to use Atom vs Pycharm? 
+## When to use Atom vs Pycharm? 
 Use Pycharm when you work on a big project with multiple connected files. If you just edit only one file, you can just use Atom or Sublime Text.
+
 ## Installations
 #### Getting Pycharm 
 1. First download the JetBrains toolbox: https://www.jetbrains.com/toolbox/app/.
