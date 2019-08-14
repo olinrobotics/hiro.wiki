@@ -1,11 +1,17 @@
+# Atom
+## What is Atom?
+
+## Installation
+https://atom.io/
+
+# Pycharm
 ## What is Pycharm?
 PyCharm is an integrated development environment (IDE) for the Python programming language. Different from a text editor (e.i. Notepad, Sublime Text, Atom,...), an IDE provides comprehensive facilities to computer programmers for software development. Pycharm, for example, provides a source code editor, build automation tools, and a debugger.
 
 Pycharm is one of many IDEs developed by JetBrains. JetBrains offers students free premium access to all their IDEs, which is a great opportunity to learn and get used to the IDE interface. 
 
-## When to use Pycharm? 
+# When to use Atom vs Pycharm? 
 Use Pycharm when you work on a big project with multiple connected files. If you just edit only one file, you can just use Atom or Sublime Text.
-
 ## Installations
 #### Getting Pycharm 
 1. First download the JetBrains toolbox: https://www.jetbrains.com/toolbox/app/.
