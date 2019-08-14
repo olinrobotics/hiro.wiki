@@ -95,6 +95,7 @@ $ sudo <command>
 ```
 
 ## Terminator - a better terminal!
+Terminator allows you to open multiple views in one tab, which helps a lot when you need to run many scripts in the background.
 
 #### Installation
 Press `ctrl + alt + t` to open a normal terminal, and run the commands below:
