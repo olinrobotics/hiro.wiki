@@ -116,3 +116,10 @@ ctrl + shift + n: Focus on the next view.
 ctrl + shift + t: Open a new tab.
 ctrl + shift + q: Exit terminator.
 ```
+
+## ZSH - plugins for terminals
+If you want to use some useful plugins for terminals (git, new themes, etc), you can install ZSH: 
+
+https://github.com/robbyrussell/oh-my-zsh
+
+![Agnoster theme](https://cloud.githubusercontent.com/assets/2618447/6316862/70f58fb6-ba03-11e4-82c9-c083bf9a6574.png)
