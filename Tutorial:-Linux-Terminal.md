@@ -2,10 +2,11 @@
 With Linux terminal, you can run commands to accomplish some tasks. The terminal can be used to execute scripts, install software packages or handle basic tasks like moving, copying and removing files. This tutorial will show you some basic usage of the terminal. 
 
 ## Basic hotkeys:
-```
-ctrl + alt + T: open terminal
+```bash
+ctrl + alt + t: open terminal
 ctrl + shilf + c: copy text
 ctrl + shilf + v: paste text
+ctrl + shilf + t: open a new tab
 ctrl + c: terminate an execution/a process/a running script
 ctrl + z: shunt an execution into the background, suspended
 ```
@@ -96,10 +97,21 @@ $ sudo <command>
 ## Terminator - a better terminal!
 
 #### Installation
-Press `ctrl + alt + T` to open Terminal, and run the commands below:
+Press `ctrl + alt + t` to open Terminal, and run the commands below:
 ```bash
 $ sudo apt-get update
 $ sudo apt-get install terminator
 ```
 
 #### Shortkeys in Terminator
+The top 4 hotkeys below would be the most useful
+
+```bash
+ctrl + shift + e: Split screen Vertically.
+ctrl + shift + o: Split screen horizontally.
+ctrl - shift + w: Close the view where the focus is on.
+ctrl + tab: Switch between views in one tab.
+ctrl + shift + n: Focus on the next view.
+ctrl + shift + t: Open a new tab.
+ctrl + shift + q: Exit terminator.
+```
