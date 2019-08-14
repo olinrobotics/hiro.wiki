@@ -97,11 +97,12 @@ $ sudo <command>
 ## Terminator - a better terminal!
 
 #### Installation
-Press `ctrl + alt + t` to open Terminal, and run the commands below:
+Press `ctrl + alt + t` to open a normal terminal, and run the commands below:
 ```bash
 $ sudo apt-get update
 $ sudo apt-get install terminator
 ```
+Then close the terminal and search for Terminator.
 
 #### Shortkeys in Terminator
 The top 4 hotkeys below would be the most useful
