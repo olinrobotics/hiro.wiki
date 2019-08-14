@@ -1,36 +1,13 @@
-## What We Do
-The [Olin Robotics Lab](http://olinrobotics.github.io) is working to build a low-cost robotic coworker that can assist in workplace tasks and interact with other humans around it. Our goal is to create an intuitive and engaging interactive experience, so that anyone at any skill level can easily work with our robot.
+## Basic tutorials:
 
-## Our demos
+## Hardware Documentation
+- [UR5](/olinrobotics/HIRo/wiki/Tutorial:-Setting-up-and-running-the-UR5-Robotic-Arm)
+- [2F-140 Gripper](https://github.com/olinrobotics/hiro/wiki/Tutorial:-Setting-up-the-Robotiq-2F-140-Gripper)
 
-### Handwritten Communication
+## Software Documentation:
+- [Xamyab Perception](/olinrobotics/HIRo/wiki/Xamyab-Perception)
+- [Xamyab Path Planning & Control](/olinrobotics/HIRo/wiki/Xamyab-Path-Planning-&-Control)
 
-[![forge_pic](https://github.com/olinrobotics/irl/blob/gh-pages/assets/images/archive/writing_thumbnail.png)](https://www.youtube.com/watch?v=HwmvSCOPStg&index=1&list=PLJM0FO8qEb3wIP3sY_EpJsm3OK1juWhqN)
-
-### Object Tracking and Recognization
-
-[![track_pic](https://github.com/olinrobotics/irl/blob/gh-pages/assets/images/archive/track_thumbnail.png)](https://www.youtube.com/watch?v=wFORJR2kNos&list=PLJM0FO8qEb3wIP3sY_EpJsm3OK1juWhqN&index=2)
-
-### Push Cup Game
-<p>Push Cup is a simple game played by one human with Edwin, demonstrating
-Edwin's capability to operate safely within the same physical space as a
-human.</p> [[Read More|Game:-Push-Cup]]
-
-[![cup_pic](https://github.com/olinrobotics/irl/blob/gh-pages/assets/images/archive/cup_thumbnail.png)](https://www.youtube.com/watch?v=dPkxl1ZD-vY&list=PLJM0FO8qEb3wIP3sY_EpJsm3OK1juWhqN&index=3)
-
-### Simon Says
-
-### Tic Tac Toe
-
-[![tictactoe_pic](https://github.com/olinrobotics/irl/blob/gh-pages/assets/images/archive/tictactoe_thumbnail.png)](https://www.youtube.com/watch?v=jjyEv3PJ6AQ&index=4&list=PLJM0FO8qEb3wIP3sY_EpJsm3OK1juWhqN&t=31s)
-
-## Software Architecture
-*Under Construction*
-
-### Main Directory:
-*Under Construction*
-
-## Useful Information
-*Under Construction*
-
-*This Github page is currently under construction. Last edited on 3/22/17.*
+## Archive:
+- [ST-R17 (Edwin)](/olinrobotics/HIRo/wiki/Tutorial:-Setting-up-and-running-the-ST-17-Robotic-Arm)
+- [Archive pages (hidden)](/olinrobotics/hiro/wiki/Archive-Pages-(Hidden))
