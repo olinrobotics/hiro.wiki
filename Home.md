@@ -29,12 +29,12 @@ Project README template: _To be updated_
 Github Wiki pages are written in the Markdown language. The language is a format-based language, much like HTML. It's fairly easy to write, and most of the work involves looking up what you want to do and copying the formatting of the code that you find. Github has a nice bar with buttons for quite a few different functions that you can use. Additionally, [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) has a general page for basic Markdown commands that is useful. To access the Markdown file for a given GitHub page, click the "Edit" button (next to the "New Page" button) on the right-hand side of the website.
 
 ## Getting Started
-- Install Ubuntu 16.04
-- How to use Linux Terminal
-- Learn Robot Operating System (ROS)
-- Learn OpenCV
-- Intro to Git
-- Atom & Pycharm
+- Install Ubuntu 16.04: https://github.com/olinrobotics/hiro/wiki/Tutorial:-Ubuntu-Installation
+- How to use Linux Terminal: https://github.com/olinrobotics/hiro/wiki/Tutorial:-Linux-Terminal
+- Learn Robot Operating System (ROS): https://github.com/olinrobotics/HIRo/wiki/Tutorial:-ROS
+- Learn OpenCV: https://github.com/olinrobotics/hiro/wiki/Tutorial:-Basic-OpenCV
+- Intro to Git: https://github.com/olinrobotics/HIRo/wiki/Tutorial:-Git
+- Atom & Pycharm: https://github.com/olinrobotics/hiro/wiki/Tutorial:-Atom-&-Pycharm-IDE
 
 ## Advanced Tutorials
 ### Perception
