@@ -13,7 +13,7 @@ This document is mainly about setting up Git. See [here](https://github.com/olin
 If you don't like reading, you can also learn git via this interactive tool: https://learngitbranching.js.org/
 
 **Note:** Git vs Github
-> Git is a distributed version control tool that can manage a development project's source code history, while GitHub is a cloud-based platform built around the Git tool. Git is a tool a developer installs locally on their computer, while GitHub is an online service that stores code pushed to it from computers running the Git tool. 
+> Git is a distributed version control tool that can manage a development project's source code history, while GitHub is a cloud-based platform built around the Git tool. Git is a tool a developer installs locally on their computer, while GitHub is an online service that stores code pushed to it from computers running the Git tool. (theserverside.com)
 
 # SSH Setup (Advanced Github usage)
 Since setting up ssh makes interventions easier, we recommend you to setup ssh keys on your machine.
