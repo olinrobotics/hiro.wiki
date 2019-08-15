@@ -16,7 +16,7 @@ Forestry.io instruction: https://github.com/olinrobotics/hiro/wiki/Github-Page-w
 Please contact the current project leader to gain permission to the Forestry platform.
 
 ## Project's repo
-Old project's repos should stay in [hiro_archive folder](https://github.com/olinrobotics/hiro/tree/master/hiro_archive). This is where the source code of your project lives. Each project should have a README that 
+Old projects' repos should stay in [hiro_archive folder](https://github.com/olinrobotics/hiro/tree/master/hiro_archive). This is where the source code of your project lives. Each project should have a README that 
 - describes the program (with a link to the project on Github page)
 - explains the structure of the code (for example, what are the classes, and how are they related?) 
 - describes how to install and run the program including versions of required software and the OS you tested on
