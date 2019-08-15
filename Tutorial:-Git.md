@@ -1,7 +1,24 @@
-This document is mainly about setting up GitHub. See [here](https://github.com/olinrobotics/olinrobotics.github.io/wiki/Tutorial:-Basics-of-Github) for GitHub basics.
+# Install Git
+To see if you already have git, open [a terminal](https://github.com/olinrobotics/hiro/wiki/Tutorial:-Linux-Terminal) and type:
+```
+$ git help
+```
+
+If you have it, you will see a help message and you can skip to the next section. Otherwise, your system might tell you how to install it.
+
+# Git Basics
+
+This document is mainly about setting up Git. See [here](https://github.com/olinrobotics/olinrobotics.github.io/wiki/Tutorial:-Basics-of-Github) for Git basics.
+
+If you don't like reading, you can also learn git via this interactive tool: https://learngitbranching.js.org/
+
+**Note:** Git vs Github
+> Git is a distributed version control tool that can manage a development project's source code history, while GitHub is a cloud-based platform built around the Git tool. Git is a tool a developer installs locally on their computer, while GitHub is an online service that stores code pushed to it from computers running the Git tool. 
+
+# SSH Setup (Advanced Github usage)
 Since setting up ssh makes interventions easier, we recommend you to setup ssh keys on your machine.
 
-# SSH Setup
+> Using the SSH protocol, you can connect and authenticate to remote servers and services. With SSH keys, you can connect to GitHub without supplying your username or password at each visit.
 
 [Official Guide](https://help.github.com/categories/ssh/)
 
@@ -105,3 +122,8 @@ However, in most cases (i.e. new to setting up the environment), you'll be setti
 7. Click **Add SSH Key**.
 
 8. If prompted, confirm your GitHub password.
+
+# Resources
+- Learn Git online: https://learngitbranching.js.org/
+- amgit by Allen Downey: https://github.com/AllenDowney/amgit/tree/master/en
+- Git tutorials by Atlassian: https://www.atlassian.com/git/tutorials/setting-up-a-repository
