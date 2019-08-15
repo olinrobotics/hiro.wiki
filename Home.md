@@ -7,9 +7,9 @@ This is where you can find all official documentation about our system. It inclu
 It also provides a temporary place to document the [current project(s)](https://github.com/olinrobotics/hiro/wiki#active-projects) because it's easier for all project members to find documentation on Github Wiki. However, Github wiki is not a place to document previous projects (old projects' documentation should stay within their own repos). That said, after each project ends, its documentation on Github Wiki has to be re-organized and then moved to the project's repo page via a pull request. Old projects on Github Wiki will be deleted when the next semester starts. 
 
 ## HIRo website
-The team website is hosted on Github page using Forestry.io as a middle-man service to build and maintain the site. The site is used to showcase our team's previous projects to the outside audience. A project post on this site needs to explain the high-level implementation of the project with polished videos and images and provide a project's repo URL (source code).
+The [team website](https://olinrobotics.github.io/hiro) is hosted on Github page using Forestry.io as a middle-man service to build and maintain the site. The site is used to showcase our team's previous projects to the outside audience. A project post on this site needs to explain the high-level implementation of the project with polished videos and images and provide a project's repo URL (source code).
 
-Branch hosted: [gh-pages](https://github.com/olinrobotics/hiro/tree/gh-pages)
+Branch hosted: [hiro/gh-pages](https://github.com/olinrobotics/hiro/tree/gh-pages)
 
 Forestry.io instruction: https://github.com/olinrobotics/hiro/wiki/Github-Page-with-Forestry.io
 
