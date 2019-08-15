@@ -13,7 +13,7 @@ Branch hosted: [hiro/gh-pages](https://github.com/olinrobotics/hiro/tree/gh-page
 
 Forestry.io instruction: https://github.com/olinrobotics/hiro/wiki/Github-Page-with-Forestry.io
 
-Please contact the current project leader to gain permission to the Forestry platform.
+Please contact the current team leader to gain permission to the Forestry platform.
 
 ## Project's repo
 Old projects' repos should stay in [hiro_archive folder](https://github.com/olinrobotics/hiro/tree/master/hiro_archive). This is where the source code of your project lives. Each project should have a README that 
