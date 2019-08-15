@@ -13,7 +13,7 @@ Branch hosted: [gh-pages](https://github.com/olinrobotics/hiro/tree/gh-pages)
 
 Forestry.io instruction: https://github.com/olinrobotics/hiro/wiki/Github-Page-with-Forestry.io
 
-Please contact the current project leader to have permission to the Forestry platform.
+Please contact the current project leader to gain permission to the Forestry platform.
 
 ## Project's repo
 Old project's repos should stay in [hiro_archive folder](https://github.com/olinrobotics/hiro/tree/master/hiro_archive). This is where the source code of your project lives. Each project should have a README that 
@@ -27,6 +27,19 @@ Project README template: _To be updated_
 # Basic tutorials
 ## General Markdown Basics
 Github Wiki pages are written in the Markdown language. The language is a format-based language, much like HTML. It's fairly easy to write, and most of the work involves looking up what you want to do and copying the formatting of the code that you find. Github has a nice bar with buttons for quite a few different functions that you can use. Additionally, [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) has a general page for basic Markdown commands that is useful. To access the Markdown file for a given GitHub page, click the "Edit" button (next to the "New Page" button) on the right-hand side of the website.
+
+## Getting Started
+- Install Ubuntu 16.04
+- How to use Linux Terminal
+- Learn Robot Operating System (ROS)
+- Learn OpenCV
+- Intro to Git
+- Atom & Pycharm
+
+## Advanced Tutorials
+### Perception
+### Path Planning and Control
+### Machine Learning
 
 # Hardware Documentation
 - [UR5](/olinrobotics/HIRo/wiki/Tutorial:-Setting-up-and-running-the-UR5-Robotic-Arm)
