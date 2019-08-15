@@ -36,10 +36,10 @@ Github Wiki pages are written in the Markdown language. The language is a format
 - Intro to Git: https://github.com/olinrobotics/HIRo/wiki/Tutorial:-Git
 - Atom & Pycharm: https://github.com/olinrobotics/hiro/wiki/Tutorial:-Atom-&-Pycharm-IDE
 
-## Advanced Tutorials
-### Perception
-### Path Planning and Control
-### Machine Learning
+# Advanced Tutorials
+## Perception
+## Path Planning and Control
+## Machine Learning
 
 # Hardware Documentation
 - [UR5](/olinrobotics/HIRo/wiki/Tutorial:-Setting-up-and-running-the-UR5-Robotic-Arm)
