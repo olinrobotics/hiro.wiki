@@ -31,10 +31,10 @@ Github Wiki pages are written in the Markdown language. The language is a format
 ## Getting Started
 - Install Ubuntu 16.04: https://github.com/olinrobotics/hiro/wiki/Tutorial:-Ubuntu-Installation
 - How to use Linux Terminal: https://github.com/olinrobotics/hiro/wiki/Tutorial:-Linux-Terminal
+- Atom & Pycharm: https://github.com/olinrobotics/hiro/wiki/Tutorial:-Atom-&-Pycharm-IDE
 - Learn Robot Operating System (ROS): https://github.com/olinrobotics/HIRo/wiki/Tutorial:-ROS
 - Learn OpenCV: https://github.com/olinrobotics/hiro/wiki/Tutorial:-Basic-OpenCV
 - Intro to Git: https://github.com/olinrobotics/HIRo/wiki/Tutorial:-Git
-- Atom & Pycharm: https://github.com/olinrobotics/hiro/wiki/Tutorial:-Atom-&-Pycharm-IDE
 
 # Advanced Tutorials
 ## Perception
