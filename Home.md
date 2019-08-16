@@ -13,6 +13,8 @@ Branch hosted: [hiro/gh-pages](https://github.com/olinrobotics/hiro/tree/gh-page
 
 Forestry.io instruction: https://github.com/olinrobotics/hiro/wiki/Github-Page-with-Forestry.io
 
+Post example: https://olinrobotics.github.io/hiro/projects/math-problem-solving/
+
 Please contact the current team leader to gain permission to the Forestry platform.
 
 ## Project's repo
@@ -22,7 +24,7 @@ Old projects' repos should stay in [hiro_archive folder](https://github.com/olin
 - describes how to install and run the program including versions of required software and the OS you tested on
 - lists contributors
 
-Project README template: _To be updated_
+Project README example: https://github.com/olinrobotics/hiro/tree/master/hiro_archive/Spring_2018_Project_Gemini/Perception
 
 # Basic tutorials
 ## General Markdown Basics
