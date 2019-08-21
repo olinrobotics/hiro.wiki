@@ -30,6 +30,8 @@ It's a color tracking script, and will walk you through how to implement it. Fro
 As always, if you need help, just ask!
 
 # OpenCV-Python Tutorials
+The recommended tutorials below are the most useful! You should grasp some basic understanding of Geometric Transformations of Images, Image Thresholding, Smoothing Images and Camera Calibration.
+
 * [Introduction to OpenCV](https://docs.opencv.org/3.0-beta/doc/py_tutorials/py_setup/py_table_of_contents_setup/py_table_of_contents_setup.html#py-table-of-content-setup): Learn how to setup OpenCV-Python on your computer!
 
 * [Gui Features in OpenCV](https://docs.opencv.org/3.0-beta/doc/py_tutorials/py_gui/py_table_of_contents_gui/py_table_of_contents_gui.html#py-table-of-content-gui): Here you will learn how to display and save images and videos, control mouse events and create trackbar.
@@ -42,8 +44,8 @@ As always, if you need help, just ask!
 
 * [Video Analysis](https://docs.opencv.org/3.0-beta/doc/py_tutorials/py_video/py_table_of_contents_video/py_table_of_contents_video.html#py-table-of-content-video): In this section you will learn different techniques to work with videos like object tracking etc.
 
-* [Camera Calibration and 3D Reconstruction](https://docs.opencv.org/3.0-beta/doc/py_tutorials/py_calib3d/py_table_of_contents_calib3d/py_table_of_contents_calib3d.html#py-table-of-content-calib): In this section we will learn about camera calibration, stereo imaging etc.
+* [(Recommended) Camera Calibration and 3D Reconstruction](https://docs.opencv.org/3.0-beta/doc/py_tutorials/py_calib3d/py_table_of_contents_calib3d/py_table_of_contents_calib3d.html#py-table-of-content-calib): In this section we will learn about camera calibration, stereo imaging etc.
 
-* [Machine Learning](https://docs.opencv.org/3.0-beta/doc/py_tutorials/py_ml/py_table_of_contents_ml/py_table_of_contents_ml.html#py-table-of-content-ml): https://docs.opencv.org/3.0-beta/doc/py_tutorials/py_ml/py_table_of_contents_ml/py_table_of_contents_ml.html#py-table-of-content-ml
+* [Machine Learning](https://docs.opencv.org/3.0-beta/doc/py_tutorials/py_ml/py_table_of_contents_ml/py_table_of_contents_ml.html#py-table-of-content-ml): In this section you will learn different image processing functions inside OpenCV.
 
 * [And many more...](https://docs.opencv.org/3.0-beta/doc/py_tutorials/py_tutorials.html)
