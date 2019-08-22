@@ -9,7 +9,7 @@ Welcome to the **ROS Wrapper 2.0 Depth Sensing** wiki!
 ## Instructions
 Follow the lastest instructions to install **ROS Wrapper for Realsense** here: https://github.com/intel-ros/realsense.
 
-Learn more about perception using a camera in [HIRo Perception](https://github.com/olinrobotics/hiro/wiki/HIRo-Perception)
+Learn more about perception using a camera in [HIRo Perception](https://github.com/olinrobotics/hiro/wiki/HIRo-Perception).
 
 ## Archive
 _(This is the old installation instructions. Follow the above instructions first before trying the below.)_
