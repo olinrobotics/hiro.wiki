@@ -57,5 +57,5 @@ Github Wiki pages are written in the Markdown language. The language is a format
 # Active Projects
 
 # Archive
-- [ST-R17 (Edwin)](/olinrobotics/HIRo/wiki/Tutorial:-Setting-up-and-running-the-ST-17-Robotic-Arm)
+These are archive pages that are hidden and cannot be found on Github Wiki. To make a page hidden, put underscore _ in front of the page title.
 - [Archive pages (hidden)](/olinrobotics/hiro/wiki/Archive-Pages-(Hidden))
