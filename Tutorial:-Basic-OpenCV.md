@@ -34,7 +34,7 @@ It's a color tracking script, and will walk you through how to implement it. Fro
 As always, if you need help, just ask!
 
 # OpenCV-Python Tutorials
-The recommended tutorials below are the most useful! You should grasp some basic understanding of Geometric Transformations of Images, Image Thresholding, Smoothing Images and Camera Calibration.
+The **recommended tutorials** below are the most useful! You should grasp some basic understanding of Geometric Transformations of Images, Image Thresholding, Smoothing Images and Camera Calibration.
 
 * [Introduction to OpenCV](https://docs.opencv.org/3.0-beta/doc/py_tutorials/py_setup/py_table_of_contents_setup/py_table_of_contents_setup.html#py-table-of-content-setup): Learn how to setup OpenCV-Python on your computer!
 
