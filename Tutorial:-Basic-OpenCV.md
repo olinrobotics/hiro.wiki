@@ -13,7 +13,11 @@ $ sudo apt-get install python-opencv
 ```
 
 To test if OpenCV is installed, type `python` in the terminal to use Python 2.7. Then type
-```python
+```bash
+$ python
+Python 2.7.12 (default, Nov 12 2018, 14:36:49) 
+[GCC 5.4.0 20160609] on linux2
+Type "help", "copyright", "credits" or "license" for more information.
 >>> import cv2 as cv
 ```
 If the results are printed out without any errors, you have installed OpenCV-Python successfully.
