@@ -45,12 +45,14 @@ Github Wiki pages are written in the Markdown language. The language is a format
 ## Machine Learning
 
 # Hardware Documentation
-- [UR5](/olinrobotics/HIRo/wiki/Tutorial:-Setting-up-and-running-the-UR5-Robotic-Arm)
-- [2F-140 Gripper](https://github.com/olinrobotics/hiro/wiki/Tutorial:-Setting-up-the-Robotiq-2F-140-Gripper)
+- [Universal Robot (UR5)](/olinrobotics/HIRo/wiki/Tutorial:-Setting-up-and-running-the-UR5-Robotic-Arm)
+- [2F-140 Gripper](/olinrobotics/hiro/wiki/Tutorial:-Setting-up-the-Robotiq-2F-140-Gripper)
+- [Kinect for XBox One Camera](/olinrobotics/hiro/wiki/Tutorial:-Kinect-for-XBox-One-camera)
+- [Intel RealSense Camera](/olinrobotics/hiro/wiki/Tutorial:-Install-ROS-Wrapper-2.0-for-Intel-RealSense-Devices)
 
 # Software Documentation
-- [Xamyab Perception](/olinrobotics/HIRo/wiki/Xamyab-Perception)
-- [Xamyab Path Planning & Control](/olinrobotics/HIRo/wiki/Xamyab-Path-Planning-&-Control)
+- [HIRo Perception](/olinrobotics/HIRo/wiki/HIRo-Perception)
+- [HIRo Path Planning & Control](/olinrobotics/HIRo/wiki/HIRo-Path-Planning-&-Control)
 
 # Active Projects
 
