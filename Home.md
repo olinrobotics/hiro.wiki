@@ -1,3 +1,4 @@
+![HIRo banner](https://raw.githubusercontent.com/olinrobotics/olinrobotics.github.io/master/images/irl.png)
 # Overview
 Documentation in HIRo occurs in 3 different places: Github wiki, [HIRo website](https://olinrobotics.github.io/hiro), and project's repo.
 
