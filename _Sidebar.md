@@ -1,6 +1,6 @@
 ### 1. Active Project:
-- [Xamyab Perception](/olinrobotics/HIRo/wiki/Xamyab-Perception)
-- [Xamyab Path Planning & Control](/olinrobotics/HIRo/wiki/Xamyab-Path-Planning-&-Control)
+- [HIRo Perception](/olinrobotics/HIRo/wiki/HIRo-Perception)
+- [HIRo Path Planning & Control](/olinrobotics/HIRo/wiki/HIRo-Path-Planning-&-Control)
 
 ### 2. Setup and Installation
 - [Ubuntu 16.04](/olinrobotics/hiro/wiki/Tutorial:-Ubuntu-Installation)
