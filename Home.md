@@ -32,17 +32,21 @@ Project README example: https://github.com/olinrobotics/hiro/tree/master/hiro_ar
 Github Wiki pages are written in the Markdown language. The language is a format-based language, much like HTML. It's fairly easy to write, and most of the work involves looking up what you want to do and copying the formatting of the code that you find. Github has a nice bar with buttons for quite a few different functions that you can use. Additionally, [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) has a general page for basic Markdown commands that is useful. To access the Markdown file for a given GitHub page, click the "Edit" button (next to the "New Page" button) on the right-hand side of the website.
 
 ## Getting Started
-- Install Ubuntu 16.04: https://github.com/olinrobotics/hiro/wiki/Tutorial:-Ubuntu-Installation
-- How to use Linux Terminal: https://github.com/olinrobotics/hiro/wiki/Tutorial:-Linux-Terminal
-- Atom & Pycharm: https://github.com/olinrobotics/hiro/wiki/Tutorial:-Atom-&-Pycharm-IDE
-- Learn Robot Operating System (ROS): https://github.com/olinrobotics/HIRo/wiki/Tutorial:-ROS
-- Intro to Git: https://github.com/olinrobotics/HIRo/wiki/Tutorial:-Git
+- [Install Ubuntu 16.04](https://github.com/olinrobotics/hiro/wiki/Tutorial:-Ubuntu-Installation)
+- [How to use Linux Terminal](https://github.com/olinrobotics/hiro/wiki/Tutorial:-Linux-Terminal)
+- [Atom & Pycharm](https://github.com/olinrobotics/hiro/wiki/Tutorial:-Atom-&-Pycharm-IDE)
+- [Learn Robot Operating System (ROS)](https://github.com/olinrobotics/HIRo/wiki/Tutorial:-ROS)
+- [Intro to Git](https://github.com/olinrobotics/HIRo/wiki/Tutorial:-Git)
 
 # Advanced Tutorials
 ## Perception
-- Learn OpenCV: https://github.com/olinrobotics/hiro/wiki/Tutorial:-Basic-OpenCV
+- [Learn OpenCV](https://github.com/olinrobotics/hiro/wiki/Tutorial:-Basic-OpenCV)
+- [HIRo Perception](/olinrobotics/HIRo/wiki/HIRo-Perception)
 
 ## Path Planning and Control
+- [Configuring MoveIt! for Your Robot](https://github.com/olinrobotics/HIRo/wiki/Tutorial:-Configuring-MoveIt!-for-Your-Robot)
+- [HIRo Path Planning & Control](/olinrobotics/HIRo/wiki/HIRo-Path-Planning-&-Control)
+
 ## Machine Learning
 
 # Hardware Documentation
