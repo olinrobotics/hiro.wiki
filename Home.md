@@ -63,6 +63,7 @@ To understand how **Perception** and **Path Planning and Control** are connected
 - [HIRo Path Planning & Control](/olinrobotics/HIRo/wiki/HIRo-Path-Planning-&-Control)
 
 # Active Projects
+Links to active projects should be listed here.
 
 # Archive
 These are archive pages that are hidden and cannot be found on Github Wiki. To make a page hidden, put underscore _ in front of the page title.
