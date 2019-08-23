@@ -43,6 +43,7 @@ To understand how **Perception** and **Path Planning and Control** are connected
 
 ## Perception
 - [Learn OpenCV](https://github.com/olinrobotics/hiro/wiki/Tutorial:-Basic-OpenCV)
+- [How to work with depth cameras](https://github.com/olinrobotics/hiro/wiki/How-to-work-with-depth-cameras%3F)
 - [HIRo Perception](/olinrobotics/HIRo/wiki/HIRo-Perception)
 
 ## Path Planning and Control
