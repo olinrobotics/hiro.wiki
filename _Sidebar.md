@@ -19,11 +19,11 @@
 - [Kinect for XBox One Camera](/olinrobotics/hiro/wiki/Tutorial:-Kinect-for-XBox-One-camera)
 - [Intel RealSense Camera](/olinrobotics/hiro/wiki/Tutorial:-Install-ROS-Wrapper-2.0-for-Intel-RealSense-Devices)
 
-## Perception
+### 6. Perception
 - [Learn OpenCV](https://github.com/olinrobotics/hiro/wiki/Tutorial:-Basic-OpenCV)
 - [How to work with depth cameras](https://github.com/olinrobotics/hiro/wiki/How-to-work-with-depth-cameras%3F)
 - [HIRo Perception](/olinrobotics/HIRo/wiki/HIRo-Perception)
 
-## Path Planning and Control
+### 7. Path Planning and Control
 - [Configuring MoveIt! for Your Robot](https://github.com/olinrobotics/HIRo/wiki/Tutorial:-Configuring-MoveIt!-for-Your-Robot)
 - [HIRo Path Planning & Control](/olinrobotics/HIRo/wiki/HIRo-Path-Planning-&-Control)
