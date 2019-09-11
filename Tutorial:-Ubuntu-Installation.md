@@ -7,6 +7,6 @@ Our current system is using ROS Kinetic which is most compatible with the Ubuntu
 Follow this instruction, except that you should use the Ubuntu version above instead of other versions mentioned in the article: https://www.tecmint.com/install-ubuntu-alongside-with-windows-dual-boot/. 
 
 In summary, there are 3 basic steps:
-- Download Ubuntu 16.04 image and burn it to a USB stick or a disk.
+- Download Ubuntu 16.04 image and burn it to a USB stick or a disk. You can use [isotousb](http://www.isotousb.com/) to burn the .iso image to a USB stick.
 - Partition your hard drive for Ubuntu. You'll need at least 80Gb, or you can just split half and half.
 - Reboot the machine and instruct the **BIOS/UEFI** to boot-up from the DVD/USB to install Ubuntu.
