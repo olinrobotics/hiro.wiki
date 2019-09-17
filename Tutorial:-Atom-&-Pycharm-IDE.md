@@ -51,5 +51,3 @@ Go to `File > Settings > Keymap` and type **close** in the search bar inside the
 * `ctrl + shift + N`: look for files with a specific name
 
 7. Font-size: the default font size is quite small. In order to change it, you can go to `File > Settings > Editor > Fonts` and update the size to 16.
-
-## Get familiar with Pycharm
