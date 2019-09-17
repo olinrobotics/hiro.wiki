@@ -42,7 +42,7 @@ Go to `File > Settings > Keymap` and type **close** in the search bar inside the
 
 * `ctrl + w`: close the current tab
 * `ctrl + shift + w`: close other tabs
-* `ctrl + alt + /`: comment out the highlighted lines of code
+* `ctrl + /`: comment out the highlighted lines of code
 * `ctrl + alt + L`: auto-indent the file
 * `ctrl + y`: delete the highlighted lines of code
 * `ctrl + F`: find text in a file. 
