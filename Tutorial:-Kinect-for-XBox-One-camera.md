@@ -1,6 +1,8 @@
 # Installation
 Install these packages to use the Kinect for XBox One camera.
 
+![4 channels from Kinect](https://github.com/olinrobotics/olinrobotics.github.io/blob/master/images/hiro-kinect-camera.png)
+
 ## lifreenect2
 Clone this repository (anywhere but NOT inside your `catkin_ws/src`) and follow the instructions in `README`. You can skip all the optional installations: https://github.com/OpenKinect/libfreenect2
 
