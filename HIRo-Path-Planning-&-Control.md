@@ -42,7 +42,16 @@ MoveIt is a primary source of a lot of the functionality for manipulation (and m
 
 ![MoveIt Path Planning through Rviz](https://github.com/olinrobotics/olinrobotics.github.io/blob/master/images/hiro-moveit.png)
 
-Follow installation instructions on this page: https://ros-planning.github.io/moveit_tutorials/doc/getting_started/getting_started.html#download-the-example-code. Please change the word `melodic` to `kinetic` when installing the software, and follow their instructions to create a **separate** catkin workspace `ws_moveit`.
+To install MoveIt!, run this command in the terminal:
+```bash
+sudo apt-get install ros-melodic-catkin python-catkin-tools
+```
+
+**Optional Tutorials:** if you want to learn more about MoveIt!, you can follow instructions on this page: https://ros-planning.github.io/moveit_tutorials/doc/getting_started/getting_started.html#download-the-example-code. 
+
+Note: Please change the word `melodic` to `kinetic` when installing the software, and follow their instructions to create a **separate** catkin workspace `ws_moveit`.
+- Setup Assistance tutorial: https://ros-planning.github.io/moveit_tutorials/doc/setup_assistant/setup_assistant_tutorial.html
+- MoveIt! with Rviz tutorial: https://ros-planning.github.io/moveit_tutorials/doc/quickstart_in_rviz/quickstart_in_rviz_tutorial.html
 
 **Troubleshooting:** If you have any problem related to `pyassimp`, you probably want to download, build and install the `assimp` package from source:  
 
@@ -56,10 +65,6 @@ make -j8
 make install
 ```
 - Then go to `/port/PyAssimp` in the source folder and run `python setup.py install`. This should create the necessary files in `/usr/local/lib/python2.7/dist-packages/pyassimp`.
-
-**Tutorials:**
-- Follow this Setup Assistance tutorial: https://ros-planning.github.io/moveit_tutorials/doc/setup_assistant/setup_assistant_tutorial.html
-- Then begin following this tutorial: https://ros-planning.github.io/moveit_tutorials/doc/quickstart_in_rviz/quickstart_in_rviz_tutorial.html
 
 ## Universal Robot (Modified version to work with 2 UR5 arms)
 This repository provides ROS support for the universal robots: https://github.com/olinrobotics/universal_robot
@@ -111,10 +116,11 @@ As MoveIt! seems to have difficulties with finding plans for the UR with full jo
 - [x] Add another arm to Gazebo
 - [x] Register MoveIt! controller to control both arms
 - [x] Attach a body to the two arms
-- [ ] Add environment constraints to MoveIt!
-- [ ] Attach a depth camera
 - [x] Connect two arms with one laptop
 - [x] Run MoveIt! with real arms
 - [x] Attach grippers to MoveIt! and Gazebo
+- [x] Attach a real depth camera to simulated Gazebo
+- [ ] Add environment constraints to MoveIt!
+- [ ] Attach a real camera with a real robot 
 - [ ] Work with the real gripper
 - [ ] Write python scripts to control everything
