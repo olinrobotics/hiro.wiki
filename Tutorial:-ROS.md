@@ -1,5 +1,5 @@
 # Introduction to ROS
-ROS stands for Robot Operating System, and is a communications protocol for disparate pieces of code to talk to one another using a standardized format for messages. In the Interactive Robotics Lab, we use ROS to tell the robots where to move their various joints. We can also tell the robots to run a certain series of moves through a different message type. 
+ROS stands for Robot Operating System, and is a communications protocol for disparate pieces of code to talk to one another using a standardized format for messages. In the Human Interactions Robotics Lab, we use ROS to tell the robots where to move their various joints. We can also tell the robots to run a certain series of moves through a different message type. 
 ## Installing ROS
 To start installing ROS (Kinetic distro), go to [Installing and Configuring Your ROS Environment](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment):
 * Install ROS (UR5 currently runs on Ubuntu 16.04 and ROS Kinetic) 
