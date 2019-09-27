@@ -5,6 +5,8 @@ Most of the depth cameras we're working with have 3 output channels: RGB, depth 
 - Point cloud channel is a collection of 3D positions (x, y, z) of the pixels relative to the camera. It can be combined with the color channel to project a 3D representation of the environment.  
 - Some cameras also provide an infrared channel.
 
+![Different channels from a depth camera](https://github.com/olinrobotics/olinrobotics.github.io/blob/master/images/hiro-kinect-camera.png)
+
 # Camera Setup
 As we're using ROS, we have to use ROS packages that can support the cameras. Most of these packages are open source and maintained by the open-source community. Different ROS packages would have different installation guides and usage, but in general, they all provide similar ROS topics that we can subscribe to and get the data from (RGB, depth and point cloud). Many topics might look similar, but they use different optimization algorithms or they have different resolutions (hd versus sd). Therefore, please make sure to read documentation or try them all out to find the one that suits your needs.
 
