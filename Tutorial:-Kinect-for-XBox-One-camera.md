@@ -15,12 +15,12 @@ It should show 4 video channels (Infrared, RGB, Depth and Point Cloud). If you n
 ## iai_kinect2
 This is a collection of tools and libraries for a ROS Interface to the Kinect One (Kinect v2).
 It contains:
-- a [calibration tool](https://github.com/code-iai/iai_kinect2/tree/master/kinect2_calibration) for calibrating the IR sensor of the Kinect One to the RGB sensor and the depth measurements
-- a [library for depth registration](https://github.com/code-iai/iai_kinect2/tree/master/kinect2_registration) with OpenCL support
-- the [bridge](https://github.com/code-iai/iai_kinect2/tree/master/kinect2_bridge) between libfreenect2 and ROS
-- a [viewer](https://github.com/code-iai/iai_kinect2/tree/master/kinect2_viewer) for the images/point clouds
+- a [calibration tool](https://github.com/olinrobotics/iai_kinect2/tree/master/kinect2_calibration) for calibrating the IR sensor of the Kinect One to the RGB sensor and the depth measurements
+- a [library for depth registration](https://github.com/olinrobotics/iai_kinect2/tree/master/kinect2_registration) with OpenCL support
+- the [bridge](https://github.com/olinrobotics/iai_kinect2/tree/master/kinect2_bridge) between libfreenect2 and ROS
+- a [viewer](https://github.com/olinrobotics/iai_kinect2/tree/master/kinect2_viewer) for the images/point clouds
 
-https://github.com/code-iai/iai_kinect2
+https://github.com/olinrobotics/iai_kinect2
 
 Clone this repository into your catkin workspace, install the dependencies and build it:
 ```bash
