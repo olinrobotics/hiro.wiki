@@ -54,3 +54,16 @@ Open rviz to display the data
 rosrun rviz rviz
 ```
 Click on **add** in the Displays section, click **by topic**, and add the PointCloud2 data. Then, change the **Fixed Frame** to `kinect2_ir_optical_frame`.
+
+## Camera Calibration
+Primarily, camera calibration is about finding the quantities internal to the camera that affect the imaging process. Camera calibration is an important step towards getting a highly accurate representation of the real world in the captured images. Below, you can see the quality differences between uncalibrated and calibrated data:
+
+Uncalibrated rectified images (depth and RGB superimposed): 
+![kinect2_cloud_calib](https://ai.uni-bremen.de/_media/kinect2_raw_nocalib.png)
+
+Calibrated rectified images (depth and RGB superimposed):
+![kinect2_cloud_calib](https://ai.uni-bremen.de/_media/kinect2_raw_calib.png)
+
+Each camera has its own calibration tool. The general method can be found here for Kinect for XBox One Camera: https://github.com/olinrobotics/iai_kinect2/tree/master/kinect2_calibration
+
+Read more: https://www.mathworks.com/help/vision/ug/camera-calibration.html
