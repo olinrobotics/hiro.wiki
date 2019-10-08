@@ -66,4 +66,6 @@ Calibrated rectified images (depth and RGB superimposed):
 
 Each camera has its own calibration tool. The general method can be found here for Kinect for XBox One Camera: https://github.com/olinrobotics/iai_kinect2/tree/master/kinect2_calibration
 
-Read more: https://www.mathworks.com/help/vision/ug/camera-calibration.html
+Read more: 
+- https://www.mathworks.com/help/vision/ug/camera-calibration.html
+- https://github.com/duckietown/lectures/blob/master/1_ideal/25_computer_vision/cv_calibration.pdf
