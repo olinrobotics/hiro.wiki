@@ -80,7 +80,7 @@ Before running `catkin_make`, make sure to install all missing packages:
 rosdep install --from-paths src --ignore-src -r -y
 ```
 
-Finally, run `catkin_make`:
+Finally, run `catkin_make` in the `catkin_ws` directory:
 ```bash
 cd ~/catkin_ws
 catkin_make
