@@ -82,9 +82,9 @@ cd ~/catkin_ws
 catkin_make
 ```
 
-To test your installation, run your simulated robot in **Gazebo** and fire up the **MoveIt!** node to perform control and planning tasks.
+To test your installation, run your simulated robot in **Gazebo** and fire up the **MoveIt!** nodes to perform control and planning tasks.
 
-To bring up the simulated robot in Gazebo, run:
+1. To bring up the simulated robot in Gazebo, run:
 ```javascript
 roslaunch ur_gazebo xamyab.launch grippers:=3 sim:=true limited:=true
 ```
@@ -101,11 +101,17 @@ roslaunch ur_gazebo xamyab.launch grippers:=3 sim:=true limited:=true
 >
 > `limited:=true` (optional/default) as MoveIt! seems to have difficulties with finding plans for the UR with full joint limits [-2pi, 2pi], this joint_limited version restricts joint limits to [-pi, pi]. 
 
-For setting up the MoveIt! nodes to allow motion planning run:
+2. For setting up the MoveIt! nodes to allow motion planning run:
 ```javascript
 roslaunch xamyab_moveit_config xamyab_moveit_planning_execution.launch grippers:=3
 ```
-For starting up RViz with a configuration including the MoveIt! Motion Planning plugin run:
+3. For starting up RViz with a configuration including the MoveIt! Motion Planning plugin run:
 ```javascript
 roslaunch xamyab_moveit_config moveit_rviz.launch
 ```
+
+## Working with real hardware
+
+To work with the real robot, instead of spinning up the simulated robot in Gazebo, we connect with the real arm and run necessary launch files. Please refer to these resources below for more information:
+- [Setting up and running the UR5 Robotic Arm](https://github.com/olinrobotics/hiro/wiki/Tutorial:-Setting-up-and-running-the-UR5-Robotic-Arm)
+- [olinrobotics/ur_modern_driver](https://github.com/olinrobotics/ur_modern_driver) (driver for the robot)
