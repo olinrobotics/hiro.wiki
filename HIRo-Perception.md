@@ -2,7 +2,7 @@
 
 The HIRO Perception Class ([hiro_core/GenericPerception.py](https://github.com/olinrobotics/hiro/blob/master/hiro_core/GenericPerception.py)) is designed to obtain color, depth, and PointCloud data from any type of camera. 
 
-## Implementation
+## Usage
 
 From the list of rostopics for the current camera being used, pick a depth, color, and PointCloud subscriber as parameters for the Perception class. 
 
@@ -18,3 +18,6 @@ Then run the Perception class method `run()` to collect and show the color, dept
 ```python
 perception.run()
 ```
+## Implementation and Extension
+
+...
