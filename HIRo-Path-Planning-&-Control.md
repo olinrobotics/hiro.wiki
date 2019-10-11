@@ -1,7 +1,9 @@
-# Installation
+# Installations
 
 ## Overview
 **Gazebo** is a simulator and it doesn't do any motion planning. ROS is the middleware that allows Gazebo to talk to other software. **MoveIt!** is a motion planning framework that uses ROS to talk to Gazebo.
+
+At the end of this tutorial, you will be able to launch our robot's simulation in Gazebo, the MoveIt! planning tool and the visualization tool in Rviz to control the simulated robot.
 
 ## Gazebo
 Gazebo is a 3D simulator, while ROS serves as the interface for the robot. With Gazebo you are able to create a 3D scenario on your computer with robots, obstacles and many other objects. Gazebo also uses a physical engine for illumination, gravity, inertia, etc.
@@ -44,14 +46,10 @@ MoveIt is a primary source of a lot of the functionality for manipulation (and m
 
 To install MoveIt!, run this command in the terminal:
 ```bash
-sudo apt-get install ros-melodic-catkin python-catkin-tools
+sudo apt-get install ros-kinetic-catkin python-catkin-tools
 ```
 
-**Optional Tutorials:** if you want to learn more about MoveIt!, you can follow instructions on this page: https://ros-planning.github.io/moveit_tutorials/doc/getting_started/getting_started.html#download-the-example-code. 
-
-Note: Please change the word `melodic` to `kinetic` when installing the software, and follow their instructions to create a **separate** catkin workspace `ws_moveit`.
-- Setup Assistance tutorial: https://ros-planning.github.io/moveit_tutorials/doc/setup_assistant/setup_assistant_tutorial.html
-- MoveIt! with Rviz tutorial: https://ros-planning.github.io/moveit_tutorials/doc/quickstart_in_rviz/quickstart_in_rviz_tutorial.html
+**Optional Tutorials:** if you want to learn more about MoveIt!, you can follow instructions on this page: https://github.com/olinrobotics/HIRo/wiki/Tutorial:-Configuring-MoveIt!-for-Your-Robot. 
 
 **Troubleshooting:** If you have any problem related to `pyassimp`, you probably want to download, build and install the `assimp` package from source:  
 
@@ -109,18 +107,4 @@ roslaunch xamyab_moveit_config moveit_rviz.launch
 ```
 
 **NOTE:**
-As MoveIt! seems to have difficulties with finding plans for the UR with full joint limits [-2pi, 2pi], there is a joint_limited version using joint limits restricted to [-pi,pi]. In order to use this joint limited version, simply use the launch file arguments `limited:=true`.
-
-# Next steps:
-- [x] Change the initial position of a UR5 in Gazebo
-- [x] Add another arm to Gazebo
-- [x] Register MoveIt! controller to control both arms
-- [x] Attach a body to the two arms
-- [x] Connect two arms with one laptop
-- [x] Run MoveIt! with real arms
-- [x] Attach grippers to MoveIt! and Gazebo
-- [x] Attach a real depth camera to simulated Gazebo
-- [ ] Add environment constraints to MoveIt!
-- [ ] Attach a real camera with a real robot 
-- [ ] Work with the real gripper
-- [ ] Write python scripts to control everything
+As MoveIt! seems to have difficulties with finding plans for the UR with full joint limits [-2pi, 2pi], there is a joint_limited version using joint limits restricted to [-pi, pi]. In order to use this joint limited version, simply use the launch file arguments `limited:=true`.
