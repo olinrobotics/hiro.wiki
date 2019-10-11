@@ -1,1 +1,0 @@
-# Architechture Overview for XAMYAB
