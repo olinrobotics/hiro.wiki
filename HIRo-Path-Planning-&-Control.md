@@ -47,7 +47,7 @@ To install MoveIt!, run this command in the terminal:
 sudo apt-get install ros-kinetic-catkin python-catkin-tools
 ```
 
-**Optional Tutorials:** if you want to learn more about MoveIt!, you can follow instructions on this page: https://github.com/olinrobotics/HIRo/wiki/Tutorial:-Configuring-MoveIt!-for-Your-Robot. 
+> **Optional Tutorials:** if you want to learn more about MoveIt!, you can follow instructions on this page: https://github.com/olinrobotics/HIRo/wiki/Tutorial:-Configuring-MoveIt!-for-Your-Robot. 
 
 **Troubleshooting:** If you have any problem related to `pyassimp`, you probably want to download, build and install the `assimp` package from source:  
 
@@ -85,24 +85,27 @@ catkin_make
 To test your installation, run your simulated robot in **Gazebo** and fire up the **MoveIt!** node to perform control and planning tasks.
 
 To bring up the simulated robot in Gazebo, run:
-```bash
-roslaunch ur_gazebo xamyab.launch grippers:=3
+```javascript
+roslaunch ur_gazebo xamyab.launch grippers:=3 sim:=true limited:=true
 ```
 
-grippers:=GRIPPER_CODE determines the number of grippers we want to use. GRIPPERS_CODE:
-- 0 = No gripper
-- 1 = Gripper for left arm only
-- 2 = Gripper for right arm only
-- 3 = Grippers for both arms
+> `grippers:=GRIPPER_CODE` (optional) determines the number of grippers we want to use. GRIPPERS_CODE:
+> - 0 = No gripper
+> - 1 = Gripper for left arm only
+> - 2 = Gripper for right arm only
+> - 3 = Grippers for both arms (default)
+>
+> `sim:=BOOLEAN` (optional) determines whether to bring up the simulated depth camera:
+> - true = bring up the camera (default)
+> - false = no camera
+>
+> `limited:=true` (optional/default) as MoveIt! seems to have difficulties with finding plans for the UR with full joint limits [-2pi, 2pi], this joint_limited version restricts joint limits to [-pi, pi]. 
 
 For setting up the MoveIt! nodes to allow motion planning run:
-```bash
+```javascript
 roslaunch xamyab_moveit_config xamyab_moveit_planning_execution.launch grippers:=3
 ```
 For starting up RViz with a configuration including the MoveIt! Motion Planning plugin run:
-```bash
+```javascript
 roslaunch xamyab_moveit_config moveit_rviz.launch
 ```
-
-**NOTE:**
-As MoveIt! seems to have difficulties with finding plans for the UR with full joint limits [-2pi, 2pi], there is a joint_limited version using joint limits restricted to [-pi, pi]. In order to use this joint limited version, simply use the launch file arguments `limited:=true`.
