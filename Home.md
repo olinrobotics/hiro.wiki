@@ -64,8 +64,8 @@ To understand how **Perception** and **Path Planning and Control** are connected
 - [HIRo Path Planning & Control](/olinrobotics/HIRo/wiki/HIRo-Path-Planning-&-Control)
 
 If you want to learn about how to create URDF models and configure your robot in MoveIt!, check out these posts:
-- [Tutorial: Creating a URDF For Your Robot](https://github.com/olinrobotics/hiro/wiki/Tutorial:-Creating-a-URDF-For-Your-Robot)
-- [Tutorial: Configuring MoveIt! for Your Robot](https://github.com/olinrobotics/HIRo/wiki/Tutorial:-Configuring-MoveIt!-for-Your-Robot)
+- [Creating a URDF For Your Robot](https://github.com/olinrobotics/hiro/wiki/Tutorial:-Creating-a-URDF-For-Your-Robot)
+- [Configuring MoveIt! for Your Robot](https://github.com/olinrobotics/HIRo/wiki/Tutorial:-Configuring-MoveIt!-for-Your-Robot)
 
 # Active Projects
 Links to active projects should be listed here.
