@@ -14,6 +14,6 @@ Note that as the brain "knows" the position of the camera relative to the roboti
 > Example: after getting processed data from Perception (i.e. where the chess pieces are on the board), the brain acting as a chess program will begin to find the best possible next step. After that, it will turn this decision into an action for Path Planning & Control to execute.
 
 ## Path Planning & Control
-After receiving motion instructions from the Brain, Path Planning & Control will send it to MoveIt!, which will plan one possible path to move the arms. MoveIt! will make sure the robot will not collide with itself and with the physical environment around the robot (sensed by the camera). The [GenericRobot](https://github.com/olinrobotics/HIRo/wiki/HIRo-Path-Planning-&-Control) class makes it easy to control the arms/grippers of the Xamyab robot using MoveIt! as the lower-level control system.
+After receiving motion instructions from the Brain, Path Planning & Control will send it to [MoveIt!](https://github.com/olinrobotics/HIRo/wiki/HIRo-Path-Planning-&-Control), which will plan one possible path to move the arms. MoveIt! will make sure the robot will not collide with itself and with the physical environment around the robot (sensed by the camera). The [GenericRobot](https://github.com/olinrobotics/HIRo/wiki/HIRo-Path-Planning-&-Control) class makes it easy to control the arms/grippers of the Xamyab robot using MoveIt! as the lower-level control system.
 
 Note that MoveIt! can work with both the simulated robot and the real one. 
