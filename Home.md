@@ -47,8 +47,8 @@ To understand how **Perception** and **Path Planning and Control** are connected
 - [HIRo Perception](/olinrobotics/HIRo/wiki/HIRo-Perception)
 
 ## Path Planning and Control
-- [Configuring MoveIt! for Your Robot](https://github.com/olinrobotics/HIRo/wiki/Tutorial:-Configuring-MoveIt!-for-Your-Robot)
 - [HIRo Path Planning & Control](/olinrobotics/HIRo/wiki/HIRo-Path-Planning-&-Control)
+- [Configuring MoveIt! for Your Robot](https://github.com/olinrobotics/HIRo/wiki/Tutorial:-Configuring-MoveIt!-for-Your-Robot)
 
 ## Machine Learning
 
