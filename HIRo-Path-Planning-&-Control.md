@@ -1,5 +1,3 @@
-# Installations
-
 ## Overview
 **Gazebo** is a simulator and it doesn't do any motion planning. ROS is the middleware that allows Gazebo to talk to other software. **MoveIt!** is a motion planning framework that uses ROS to talk to Gazebo.
 
