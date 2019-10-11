@@ -1,5 +1,7 @@
 The robot Xamyab has three specific parts: Perception (sense), Brain (think), and Path Planning & Control (act). The general workflow is that the robot will sense the environment using some sensors (cameras, LIDAR,...), process the data to make decisions, and finally perform some actions. This overview will explain some basic ideas how each part works for our Xamyab robot.
 
+![Architecture Overview](https://github.com/olinrobotics/olinrobotics.github.io/blob/master/images/hiro-architecture-overview.png)
+
 ## Perception
 
 For Xamyab, the depth camera (i.e. Kinect) will collect the RGB, depth, pointclouds, and infrared data ([How to work with depth cameras](https://github.com/olinrobotics/hiro/wiki/How-to-work-with-depth-cameras%3F)). Different camera types have their own libraries and ROS packages that we need to install in order to integrate with ROS. Our [GenericPerception](https://github.com/olinrobotics/HIRo/wiki/HIRo-Perception) python class can be easily extended to obtain and manipulate the raw camera data. It's recommended that each project should extend (inherit) the GenericPerception class for their own image processing purposes (object recognition, machine learning, etc.) The processed data will then be used by the Brain.
