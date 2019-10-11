@@ -4,9 +4,10 @@
 
 ### 2. Setup and Installation
 - [Ubuntu 16.04](/olinrobotics/hiro/wiki/Tutorial:-Ubuntu-Installation)
+- [Linux Terminal](https://github.com/olinrobotics/hiro/wiki/Tutorial:-Linux-Terminal)
 - [ROS](/olinrobotics/HIRo/wiki/Tutorial:-ROS)
-- [Git](/olinrobotics/HIRo/wiki/Tutorial:-Git)
-- [Dependencies](/olinrobotics/HIRo/wiki/Tutorial:-Install-Dependencies)
+- [Atom & Pycharm](https://github.com/olinrobotics/hiro/wiki/Tutorial:-Atom-&-Pycharm-IDE)
+- [Intro to Git](/olinrobotics/HIRo/wiki/Tutorial:-Git)
 
 ### 3. Working with the Arms
 - [UR5](/olinrobotics/HIRo/wiki/Tutorial:-Setting-up-and-running-the-UR5-Robotic-Arm)
@@ -25,5 +26,5 @@
 - [HIRo Perception](/olinrobotics/HIRo/wiki/HIRo-Perception)
 
 ### 7. Path Planning and Control
-- [Configuring MoveIt! for Your Robot](https://github.com/olinrobotics/HIRo/wiki/Tutorial:-Configuring-MoveIt!-for-Your-Robot)
 - [HIRo Path Planning & Control](/olinrobotics/HIRo/wiki/HIRo-Path-Planning-&-Control)
+- [Configuring MoveIt! for Your Robot](https://github.com/olinrobotics/HIRo/wiki/Tutorial:-Configuring-MoveIt!-for-Your-Robot)
