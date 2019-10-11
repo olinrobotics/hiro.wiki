@@ -71,18 +71,24 @@ cd ~/catkin_ws/src/
 git clone https://github.com/olinrobotics/universal_robot.git
 ```
 
-Before running `catkin_make`, make sure to install all missing packages:
-```bash
-rosdep install --from-paths src --ignore-src -r -y
-```
-
-Finally, run `catkin_make` in the `catkin_ws` directory:
+Before running `catkin_make`, make sure to install all missing packages. Run the script below in the `catkin_ws` directory:
 ```bash
 cd ~/catkin_ws
+rosdep install --from-paths src --ignore-src -r -y
+catkin_make
+```
+## HIRo Core
+Finally, we need common packages to run sensor software. Clone the main [HIRo repository](https://github.com/olinrobotics/hiro) to your `/src` folder and run `catkin_make`:
+
+```bash
+cd ~/catkin_ws/src/
+git clone https://github.com/olinrobotics/hiro.git
+cd ..
 catkin_make
 ```
 
-To test your installation, run your simulated robot in **Gazebo** and fire up the **MoveIt!** nodes to perform control and planning tasks.
+## Test your Installations
+To test your installations, run your simulated robot in **Gazebo** and fire up the **MoveIt!** nodes to perform control and planning tasks.
 
 1. To bring up the simulated robot in Gazebo, run:
 ```javascript
