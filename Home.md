@@ -59,7 +59,7 @@ To understand how **Perception** and **Path Planning and Control** are connected
 - [Intel RealSense Camera](/olinrobotics/hiro/wiki/Tutorial:-Install-ROS-Wrapper-2.0-for-Intel-RealSense-Devices)
 
 # Software Documentation
-- [Architechture Overview for XAMYAB](https://github.com/olinrobotics/hiro/wiki/Architechture-Overview-for-XAMYAB)
+- [Architecture Overview for XAMYAB](https://github.com/olinrobotics/hiro/wiki/Architecture-Overview-for-XAMYAB)
 - [HIRo Perception](/olinrobotics/HIRo/wiki/HIRo-Perception)
 - [HIRo Path Planning & Control](/olinrobotics/HIRo/wiki/HIRo-Path-Planning-&-Control)
 
