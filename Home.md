@@ -39,7 +39,7 @@ Github Wiki pages are written in the Markdown language. The language is a format
 - [Intro to Git](https://github.com/olinrobotics/HIRo/wiki/Tutorial:-Git)
 
 # Advanced Tutorials
-To understand how **Perception** and **Path Planning and Control** are connected, check out [Architechture Overview for XAMYAB](https://github.com/olinrobotics/hiro/wiki/Architechture-Overview-for-XAMYAB).
+To understand how **Perception** and **Path Planning and Control** are connected, check out [Architecture Overview for XAMYAB](https://github.com/olinrobotics/hiro/wiki/Architecture-Overview-for-XAMYAB).
 
 ## Perception
 - [Learn OpenCV](https://github.com/olinrobotics/hiro/wiki/Tutorial:-Basic-OpenCV)
