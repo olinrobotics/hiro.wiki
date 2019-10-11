@@ -60,17 +60,9 @@ roslaunch ur_bringup ur5_bringup.launch robot_ip:=IP_OF_THE_ROBOT [reverse_port:
 
 Currently, the IPs are: `10.42.1.175` and `10.42.0.54`
 
-7. Test command  
-`rosrun ur_driver test_move.py`  
-**PLEASE MAKE SURE THE ARM IS CLEAR BEFORE MOVING**
+7. Test command
 
-8. Launch ROS topic  
-
-**One robotic arm:**
-
-`rosrun hiro ur5_arm_node.py robot_ip:=10.42.0.54`  
-**PLEASE MAKE SURE THE ARM IS CLEAR BEFORE MOVING**  
-The arm can be controlled either by joint-based behavior through `behaviors_cmd_%arm_name` or by xyz coordinates through `coordinates_cmd%arm_name` For a complete example about how to control the arm, please reference [this code](https://github.com/olinrobotics/hiro/blob/master/hiro_archive/Spring_2018_Project_Gemini/Planning/path_planner.py).
+*Under construction*
 
 ## UR5 Firmware Update
 If you need to update UR5 firmware to work with the newest ROS packages, please follow the steps below:
