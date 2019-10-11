@@ -1,5 +1,3 @@
-## Architecture Overview for XAMYAB
-
 The robot Xamyab has three specific parts: Perception (sense), Brain (think), and Path Planning & Control (act). The general workflow is that the robot will sense the environment using some sensors (cameras, LIDAR,...), process the data to make decisions, and finally perform some actions. This overview will explain some basic ideas how each part works for our Xamyab robot.
 
 ## Perception
