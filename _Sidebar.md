@@ -26,5 +26,5 @@
 - [HIRo Perception](/olinrobotics/HIRo/wiki/HIRo-Perception)
 
 ### 7. Path Planning and Control
+- [MoveIt! for Xamyab](/olinrobotics/HIRo/wiki/MoveIt!-for-Xamyab)
 - [HIRo Path Planning & Control](/olinrobotics/HIRo/wiki/HIRo-Path-Planning-&-Control)
-- [Configuring MoveIt! for Your Robot](https://github.com/olinrobotics/HIRo/wiki/Tutorial:-Configuring-MoveIt!-for-Your-Robot)
