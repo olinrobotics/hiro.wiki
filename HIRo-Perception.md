@@ -42,6 +42,6 @@ class MyPerception(GenericPerception):
         pass
 
 # Use your custom class
-perception = MyPerception("", "", "")
+perception = MyPerception(DepthSubscriber, ColorSubscriber, PointCloudSubscriber)
 perception.run()
 ```
