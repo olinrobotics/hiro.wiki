@@ -87,7 +87,7 @@ rosdep install --from-paths src --ignore-src -r -y
 catkin_make      # You can run catkin_make after downloading all packages in Section 2.5
 ```
 
-### 2.4 Robotiq Gripper (2f_140)
+### 2.4 Robotiq 2F-140 Gripper
 This ROS package contains the URDF of the gripper, which is needed to spin up the simulated robot in Gazebo. 
 
 ```bash
@@ -139,7 +139,7 @@ roslaunch xamyab_moveit_config moveit_rviz.launch
 
 To work with the real robot, instead of spinning up the simulated robot in Gazebo (step 1 in Section 2.6), we connect with the real arms/grippers and run necessary launch files. Please refer to these resources below for more information:
 - [Setting up and running the UR5 Robotic Arm](https://github.com/olinrobotics/hiro/wiki/Tutorial:-Setting-up-and-running-the-UR5-Robotic-Arm): you already downloaded the URDF model of the robot in Section 2.3. Now, you need some packages to work with the real hardware.
-- [Setting-up-the-Robotiq-2F-140-Gripper](https://github.com/olinrobotics/hiro/wiki/Tutorial:-Setting-up-the-Robotiq-2F-140-Gripper): You already downloaded the URDF model for the gripper and the controller package to work with the real hardware in Section 2.4. This tutorial will show you how to use the controller package.
+- [Setting up the Robotiq 2F-140 Gripper](https://github.com/olinrobotics/hiro/wiki/Tutorial:-Setting-up-the-Robotiq-2F-140-Gripper): You already downloaded the URDF model for the gripper and the controller package to work with the real hardware in Section 2.4. This tutorial will show you how to use the controller package.
 
 Following the tutorials will help you understand how to connect and control each hardware component separately (i.e. one arm or one gripper). However, if you want to control the whole Xamyab robot, all you need to run are these launch files:
 
