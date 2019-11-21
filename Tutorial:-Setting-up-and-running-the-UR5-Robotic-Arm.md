@@ -62,7 +62,7 @@ Currently, the IPs are: `10.42.1.175` and `10.42.0.54`
 
 **Step 7** Test command
 
-**PLEASE STOP!** There is no test command. You should not run any random python script to move a UR5 arm without using the MoveIt! interface. It's extremely dangerous to run a script without knowing what the arm would do. Please refer to [MoveIt! for Xamyab](https://github.com/olinrobotics/HIRo/wiki/MoveIt!-for-Xamyab#3-working-with-real-hardware) to learn how to control the UR5 arm with MoveIt!, which provides us a nice visualization interface.
+**PLEASE STOP!** There is no test command. You should not run any random python script to move a UR5 arm without using the MoveIt! interface. It's extremely dangerous to run a script without knowing what the arm would do. Please refer to [MoveIt! for Xamyab](https://github.com/olinrobotics/HIRo/wiki/MoveIt!-for-Xamyab#3-working-with-real-hardware) to learn how to control the UR5 arm with MoveIt!, which provides us a nice planning and visualization interface in Rviz.
 
 ## UR5 Firmware Update
 If you need to update UR5 firmware to work with the newest ROS packages, please follow the steps below:
