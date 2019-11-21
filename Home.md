@@ -74,7 +74,7 @@ If you want to learn about how to create URDF models and configure your robot in
 - [olinrobotics/ur_modern_driver](/olinrobotics/ur_modern_driver): is used to connect with the real UR arms. It contains the launch file to run the real robot.
 - [olinrobotics/iai_kinect2](/olinrobotics/iai_kinect2): ROS package for Xbox Kinect camera.
 
-**1. What do I need to control the Robot using MoveIt!?**
+**1. What packages do I need to control the robot Xamyab using MoveIt!?**
 
 |                                    Repository                                   | Simulated Robot | Real Harware |
 |:-------------------------------------------------------------------------------:|:---------------:|:------------:|
