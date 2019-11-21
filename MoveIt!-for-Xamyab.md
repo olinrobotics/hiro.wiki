@@ -156,7 +156,7 @@ roslaunch robotiq_2f_gripper_control xamyab_robotiq_dual_action_server.launch le
 
 **Step 2** Connect with two robotic arms:
 ```javascript
-roslaunch ur_modern_driver xamyab_bringup.launch grippers:=3
+roslaunch ur_modern_driver xamyab_bringup.launch left_robot_ip:=10.42.0.54 right_robot_ip:=10.42.1.175 left_reverse_port:=50001 right_reverse_port:=50002 grippers:=3
 ```
 
 **Step 3** For setting up the MoveIt! nodes to allow motion planning run:
@@ -169,4 +169,4 @@ roslaunch xamyab_moveit_config xamyab_moveit_planning_execution.launch grippers:
 roslaunch xamyab_moveit_config moveit_rviz.launch
 ```
 
-**Notes:** All the arguments (grippers, right_sim, left_sim) are optional, but you should know that they exist. You can find more arguments and their documentation in each of the launch files.
+**Notes:** All the arguments (grippers, left_sim, left_robot_ip, etc) are optional, but you should know that they exist. You can find more arguments and their documentation in each of the launch files.
