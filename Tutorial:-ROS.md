@@ -48,3 +48,7 @@ python module available to the whole workspace. You should put ROS­ independent
 reusable code module (for this, and other modules) in the `include/<package_name>` folder.
 
 **Reference:** http://duckietown.mit.edu/media/pdfs/1rpRisFoCYUm0XT78j-nAYidlh-cDtLCdEbIaBCnx9ew.pdf
+
+## Tips
+To enable ROS debug message output to the terminal window:  
+http://wiki.ros.org/rosconsole#Configuration
