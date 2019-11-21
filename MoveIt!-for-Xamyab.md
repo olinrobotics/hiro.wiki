@@ -155,7 +155,7 @@ roslaunch robotiq_2f_gripper_control xamyab_robotiq_dual_action_server.launch le
 `left_sim` and `right_sim` indicate whether the left/right gripper is simulated or real.
 
 **Step 2** Connect with two robotic arms:
-```javascript
+```bash
 roslaunch ur_modern_driver xamyab_bringup.launch left_robot_ip:=10.42.0.54 right_robot_ip:=10.42.1.175 left_reverse_port:=50001 right_reverse_port:=50002 grippers:=3
 ```
 
