@@ -71,6 +71,8 @@ make install
 ```
 - Then go to `/port/PyAssimp` in the source folder and run `python setup.py install`. This should create the necessary files in `/usr/local/lib/python2.7/dist-packages/pyassimp`.
 
+**Now that you've installed Gazebo and MoveIt! It's time to clone our team's ROS packages to work with the Xamyab robot!**
+
 ### 2.3 Universal Robot (Modified version to work with 2 UR5 arms)
 This repository provides ROS support for the universal robots: https://github.com/olinrobotics/universal_robot
 
@@ -148,7 +150,7 @@ Following the tutorials will help you understand how to connect and control each
 roslaunch robotiq_2f_gripper_control xamyab_robotiq_dual_action_server.launch left_sim:=true right_sim:=false
 ```
 
-`left_sim` and `right_sim` means whether to spin up a left/right gripper simulation.
+`left_sim` and `right_sim` means whether the left/right gripper is simulated or real.
 
 2. Connect with two robotic arms:
 ```javascript
