@@ -1,9 +1,18 @@
-## Overview
+## 1. Overview
 **Gazebo** is a simulator and it doesn't do any motion planning. ROS is the middleware that allows Gazebo to talk to other software. **MoveIt!** is a motion planning framework that uses ROS to talk to Gazebo.
 
 At the end of this tutorial, you will be able to launch our robot's simulation in Gazebo, the MoveIt! planning tool and the visualization tool in Rviz to control the **simulated robot**. Please refer to the [last section](#Working-with-real-hardware) for controlling the **real robot**.
 
-## Gazebo
+**What do I need to control the Xamyab robot using MoveIt!?**
+
+|                                    Repository                                   | Simulated Robot (Gazebo) | Real Harware |
+|:-------------------------------------------------------------------------------:|:---------------:|:------------:|
+| [olinrobotics/universal_robot](/olinrobotics/universal_robot)                   |        x        |       x      |
+| [olinrobotics/robotiq_2finger_grippers](/olinrobotics/robotiq_2finger_grippers) |        x        |       x      |
+| [olinrobotics/ur_modern_driver](/olinrobotics/ur_modern_driver)                 |                 |       x      |
+
+## 2. Simulated Robot in Gazebo
+### 2.1 Gazebo
 Gazebo is a 3D simulator, while ROS serves as the interface for the robot. With Gazebo you are able to create a 3D scenario on your computer with robots, obstacles and many other objects. Gazebo also uses a physical engine for illumination, gravity, inertia, etc.
 
 ![Gazebo](https://github.com/olinrobotics/olinrobotics.github.io/blob/master/images/hiro-gazebo.png)
@@ -37,7 +46,7 @@ sudo apt-get update
 sudo apt-get install ros-kinetic-gazebo9-ros-pkgs ros-kinetic-gazebo9-ros-control                      
 ```
 
-## MoveIt!
+### 2.2 MoveIt!
 MoveIt is a primary source of a lot of the functionality for manipulation (and mobile manipulation) in ROS. MoveIt builds on the ROS messaging and build systems and utilizes some of the common tools in ROS like the ROS Visualizer (Rviz) and the ROS robot format (URDF). MoveIt is fast becoming the entry point into ROS, especially through the use of the MoveIt Setup Assistant for configuring new robots.
 
 ![MoveIt Path Planning through Rviz](https://github.com/olinrobotics/olinrobotics.github.io/blob/master/images/hiro-moveit.png)
@@ -62,7 +71,7 @@ make install
 ```
 - Then go to `/port/PyAssimp` in the source folder and run `python setup.py install`. This should create the necessary files in `/usr/local/lib/python2.7/dist-packages/pyassimp`.
 
-## Universal Robot (Modified version to work with 2 UR5 arms)
+### 2.3 Universal Robot (Modified version to work with 2 UR5 arms)
 This repository provides ROS support for the universal robots: https://github.com/olinrobotics/universal_robot
 
 Clone the repository into your catkin workspace and make sure you are working with the `hiro-xamyab` branch. Install the dependencies and build it:
@@ -77,7 +86,7 @@ cd ~/catkin_ws
 rosdep install --from-paths src --ignore-src -r -y
 catkin_make
 ```
-## HIRo Core
+### 2.4 HIRo Core
 Finally, we need common packages to run sensor software. Clone the main [HIRo repository](https://github.com/olinrobotics/hiro) to your `/src` folder and run `catkin_make`:
 
 ```bash
@@ -87,7 +96,7 @@ cd ..
 catkin_make
 ```
 
-## Test your Installations
+### 2.5 Test your Installations
 To test your installations, run your simulated robot in **Gazebo** and fire up the **MoveIt!** nodes to perform control and planning tasks.
 
 1. To bring up the simulated robot in Gazebo, run:
@@ -116,9 +125,9 @@ roslaunch xamyab_moveit_config xamyab_moveit_planning_execution.launch grippers:
 roslaunch xamyab_moveit_config moveit_rviz.launch
 ```
 
-## Working with Real Hardware
+## 3. Working with Real Hardware
 
-To work with the real robot, instead of spinning up the simulated robot in Gazebo, we connect with the real arms/grippers and run necessary launch files. Please refer to these resources below for more information:
+To work with the real robot, instead of spinning up the simulated robot in Gazebo (step 1 in Section 2.5), we connect with the real arms/grippers and run necessary launch files. Please refer to these resources below for more information:
 - [Setting up and running the UR5 Robotic Arm](https://github.com/olinrobotics/hiro/wiki/Tutorial:-Setting-up-and-running-the-UR5-Robotic-Arm)
 - [olinrobotics/ur_modern_driver](https://github.com/olinrobotics/ur_modern_driver) (driver for the UR5 arms)
 - Grippers driver: *under construction*
