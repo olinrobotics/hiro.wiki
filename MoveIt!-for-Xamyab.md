@@ -3,7 +3,7 @@
 
 At the end of this tutorial, you will be able to launch our robot's simulation in Gazebo, the MoveIt! planning tool and the visualization tool in Rviz to control the **simulated robot**. Please refer to the [last section](#3-working-with-real-hardware) for controlling the **real robot**.
 
-**1. What packages do I need to control the robot Xamyab using MoveIt!?**
+**What packages do I need to control the robot Xamyab using MoveIt!?**
 
 |                                    Repository                                   | Simulated Robot (Gazebo) | Real Harware |
 |:-------------------------------------------------------------------------------:|:---------------:|:------------:|
@@ -18,7 +18,8 @@ Gazebo is a 3D simulator, while ROS serves as the interface for the robot. With 
 ![Gazebo](https://github.com/olinrobotics/olinrobotics.github.io/blob/master/images/hiro-gazebo.png)
 
 When installing ROS Kinetic full version, you'd already get Gazebo. However, we need Gazebo9 to avoid this error, [spawn_model -J initial joint positions not working #93](https://github.com/ros-simulation/gazebo_ros_pkgs/issues/93) (basically the bug is that we cannot set initial positions for the joints for our simulated robot using the -J argument in the launch file)
-1. Setup your computer to accept software from packages.osrfoundation.org.
+
+**Step 1** Setup your computer to accept software from packages.osrfoundation.org.
 ```bash
 sudo sh -c 'echo "deb http://packages.osrfoundation.org/gazebo/ubuntu-stable `lsb_release -cs` main" > /etc/apt/sources.list.d/gazebo-stable.list'
 ```
@@ -31,17 +32,17 @@ cat /etc/apt/sources.list.d/gazebo-stable.list
 deb http://packages.osrfoundation.org/gazebo/ubuntu-stable xenial main
 ```
 
-2. Setup keys
+**Step 2** Setup keys
 ```bash
 wget http://packages.osrfoundation.org/gazebo.key -O - | sudo apt-key add -
 ```
 
-3. Update Debian package
+**Step 3** Update Debian package
 ```bash
 sudo apt-get update
 ```
 
-4. Install Gazebo9.
+**Step 4** Install Gazebo9.
 ```bash
 sudo apt-get install ros-kinetic-gazebo9-ros-pkgs ros-kinetic-gazebo9-ros-control                      
 ```
@@ -95,6 +96,7 @@ This ROS package contains the URDF of the gripper, which is needed to spin up th
 ```bash
 cd ~/catkin_ws/src/
 git clone https://github.com/olinrobotics/universal_robot.git
+cd ..
 catkin_make      # You can run catkin_make after downloading all packages in Section 2.5
 ```
 
@@ -111,7 +113,7 @@ catkin_make
 ### 2.6 Test your Installations
 To test your installations, run your simulated robot in **Gazebo** and fire up the **MoveIt!** nodes to perform control and planning tasks.
 
-1. To bring up the simulated robot in Gazebo, run:
+**Step 1** To bring up the simulated robot in Gazebo, run:
 ```javascript
 roslaunch ur_gazebo xamyab.launch grippers:=3 sim:=true limited:=true
 ```
@@ -128,41 +130,41 @@ roslaunch ur_gazebo xamyab.launch grippers:=3 sim:=true limited:=true
 >
 > `limited:=true` (optional/default) as MoveIt! seems to have difficulties with finding plans for the UR with full joint limits [-2pi, 2pi], this joint_limited version restricts joint limits to [-pi, pi]. 
 
-2. For setting up the MoveIt! nodes to allow motion planning run:
+**Step 2** For setting up the MoveIt! nodes to allow motion planning run:
 ```javascript
 roslaunch xamyab_moveit_config xamyab_moveit_planning_execution.launch grippers:=3
 ```
-3. For starting up RViz with a configuration including the MoveIt! Motion Planning plugin run:
+**Step 3** For starting up RViz with a configuration including the MoveIt! Motion Planning plugin run:
 ```javascript
 roslaunch xamyab_moveit_config moveit_rviz.launch
 ```
 
 ## 3. Working with Real Hardware
 
-To work with the real robot, instead of spinning up the simulated robot in Gazebo (step 1 in Section 2.6), we connect with the real arms/grippers and run necessary launch files. Please refer to these resources below for more information:
-- [Setting up and running the UR5 Robotic Arm](https://github.com/olinrobotics/hiro/wiki/Tutorial:-Setting-up-and-running-the-UR5-Robotic-Arm): you already downloaded the URDF model of the robot in Section 2.3. Now, you need some packages to work with the real hardware.
-- [Setting up the Robotiq 2F-140 Gripper](https://github.com/olinrobotics/hiro/wiki/Tutorial:-Setting-up-the-Robotiq-2F-140-Gripper): You already downloaded the URDF model for the gripper and the controller package to work with the real hardware in Section 2.4. This tutorial will show you how to use the controller package.
+To work with the real robot, instead of spinning up the simulated robot in Gazebo (step 1 in Section 2.6), we connect with the real arms/grippers and run necessary launch files. Please refer to these resources below for more instruction on how to connect with the hardware:
+- [Setting up and running the UR5 Robotic Arm](https://github.com/olinrobotics/hiro/wiki/Tutorial:-Setting-up-and-running-the-UR5-Robotic-Arm): you already downloaded the URDF model of the robot in Section 2.3. Now, you need the [olinrobotics/ur_modern_driver](/olinrobotics/ur_modern_driver) to work with the real hardware.
+- [Setting up the Robotiq 2F-140 Gripper](https://github.com/olinrobotics/hiro/wiki/Tutorial:-Setting-up-the-Robotiq-2F-140-Gripper): You already downloaded the URDF model for the gripper and the controller package to work with the real hardware in Section 2.4. This tutorial will show you how to connect the physical gripper and use the controller package.
 
 Following the tutorials will help you understand how to connect and control each hardware component separately (i.e. one arm or one gripper). However, if you want to control the whole Xamyab robot, all you need to run are these launch files:
 
-1. Spin up one simulated gripper and connect with a real gripper:
+**Step 1** Spin up one simulated gripper and connect with a real gripper:
 ```javascript
 roslaunch robotiq_2f_gripper_control xamyab_robotiq_dual_action_server.launch left_sim:=true right_sim:=false
 ```
 
 `left_sim` and `right_sim` means whether the left/right gripper is simulated or real.
 
-2. Connect with two robotic arms:
+**Step 2** Connect with two robotic arms:
 ```javascript
 roslaunch ur_modern_driver xamyab_bringup.launch grippers:=3
 ```
 
-3. For setting up the MoveIt! nodes to allow motion planning run:
+**Step 3** For setting up the MoveIt! nodes to allow motion planning run:
 ```javascript
 roslaunch xamyab_moveit_config xamyab_moveit_planning_execution.launch grippers:=3
 ```
 
-4. For starting up RViz with a configuration including the MoveIt! Motion Planning plugin run:
+**Step 4** For starting up RViz with a configuration including the MoveIt! Motion Planning plugin run:
 ```javascript
 roslaunch xamyab_moveit_config moveit_rviz.launch
 ```
