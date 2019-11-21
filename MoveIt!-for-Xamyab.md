@@ -1,7 +1,7 @@
 ## 1. Overview
 **Gazebo** is a simulator and it doesn't do any motion planning. ROS is the middleware that allows Gazebo to talk to other software. **MoveIt!** is a motion planning framework that uses ROS to talk to Gazebo.
 
-At the end of this tutorial, you will be able to launch our robot's simulation in Gazebo, the MoveIt! planning tool and the visualization tool in Rviz to control the **simulated robot**. Please refer to the [last section](#Working-with-real-hardware) for controlling the **real robot**.
+At the end of this tutorial, you will be able to launch our robot's simulation in Gazebo, the MoveIt! planning tool and the visualization tool in Rviz to control the **simulated robot**. Please refer to the [last section](#3-working-with-real-hardware) for controlling the **real robot**.
 
 **What do I need to control the Xamyab robot using MoveIt!?**
 
@@ -128,6 +128,29 @@ roslaunch xamyab_moveit_config moveit_rviz.launch
 ## 3. Working with Real Hardware
 
 To work with the real robot, instead of spinning up the simulated robot in Gazebo (step 1 in Section 2.5), we connect with the real arms/grippers and run necessary launch files. Please refer to these resources below for more information:
-- [Setting up and running the UR5 Robotic Arm](https://github.com/olinrobotics/hiro/wiki/Tutorial:-Setting-up-and-running-the-UR5-Robotic-Arm)
-- [olinrobotics/ur_modern_driver](https://github.com/olinrobotics/ur_modern_driver) (driver for the UR5 arms)
-- Grippers driver: *under construction*
+- [Setting up and running the UR5 Robotic Arm](https://github.com/olinrobotics/hiro/wiki/Tutorial:-Setting-up-and-running-the-UR5-Robotic-Arm): you already downloaded the URDF model of the robot in Section 2.3. Now, you need some packages to work with the real hardware.
+- [Setting-up-the-Robotiq-2F-140-Gripper](https://github.com/olinrobotics/hiro/wiki/Tutorial:-Setting-up-the-Robotiq-2F-140-Gripper): You already downloaded the URDF model for the gripper and the controller package to work with the real hardware in Section 2.4. This tutorial will show you how to use the controller package.
+
+Following the tutorials will help you understand how to connect and control each hardware component separately (i.e. one arm or one gripper). However, if you want to control the whole Xamyab robot, all you need to run are these launch files:
+
+1. Spin up one simulated gripper and connect with a real gripper:
+```javascript
+roslaunch robotiq_2f_gripper_control xamyab_robotiq_dual_action_server.launch left_sim:=true right_sim:=false
+```
+
+2. Connect with two robotic arms:
+```javascript
+roslaunch ur_modern_driver xamyab_bringup.launch grippers:=3
+```
+
+3. For setting up the MoveIt! nodes to allow motion planning run:
+```javascript
+roslaunch xamyab_moveit_config xamyab_moveit_planning_execution.launch grippers:=3
+```
+
+4. For starting up RViz with a configuration including the MoveIt! Motion Planning plugin run:
+```javascript
+roslaunch xamyab_moveit_config moveit_rviz.launch
+```
+
+**Notes:** All the arguments (grippers, right_sim, left_sim) are optional, but you should know that they exist. You can find more arguments in each of the launch files.
