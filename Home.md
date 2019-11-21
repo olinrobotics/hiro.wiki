@@ -69,8 +69,8 @@ If you want to learn about how to create URDF models and configure your robot in
 
 # Essential Repositories
 - [olinrobotics/hiro](/olinrobotics/hiro): Main repository where we store our projects.
-- [olinrobotics/universal_robot](/olinrobotics/universal_robot): repository that stores the urdfs of UR3/UR5/UR10 arms and the Xamyab robot. It also contains the simulated Gazebo setups and the MoveIt! configurations for these models. Note that it does not have the gripper's urdf model (next repo).
-- [olinrobotics/robotiq_2finger_grippers](/olinrobotics/robotiq_2finger_grippers): contains the urdf for the 2f_140 gripper. It also has the controller that works with the real gripper. 
+- [olinrobotics/universal_robot](/olinrobotics/universal_robot): repository that stores the URDFs of UR3/UR5/UR10 arms and the Xamyab robot. It also contains the simulated Gazebo setups and the MoveIt! configurations for these models. Note that it does not have the gripper's URDF model (next repo).
+- [olinrobotics/robotiq_2finger_grippers](/olinrobotics/robotiq_2finger_grippers): contains the URDF for the 2f_140 gripper. It also has the controller that works with the real gripper. 
 - [olinrobotics/ur_modern_driver](/olinrobotics/ur_modern_driver): is used to connect with the real UR arms. It contains the launch file to run the real robot.
 - [olinrobotics/iai_kinect2](/olinrobotics/iai_kinect2): ROS package for Xbox Kinect camera.
 
