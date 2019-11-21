@@ -152,7 +152,7 @@ Following the tutorials will help you understand how to connect and control each
 roslaunch robotiq_2f_gripper_control xamyab_robotiq_dual_action_server.launch left_sim:=true right_sim:=false
 ```
 
-`left_sim` and `right_sim` means whether the left/right gripper is simulated or real.
+`left_sim` and `right_sim` indicate whether the left/right gripper is simulated or real.
 
 **Step 2** Connect with two robotic arms:
 ```javascript
