@@ -3,7 +3,7 @@
 
 At the end of this tutorial, you will be able to launch our robot's simulation in Gazebo, the MoveIt! planning tool and the visualization tool in Rviz to control the **simulated robot**. Please refer to the [last section](#3-working-with-real-hardware) for controlling the **real robot**.
 
-**What do I need to control the Xamyab robot using MoveIt!?**
+**1. What packages do I need to control the robot Xamyab using MoveIt!?**
 
 |                                    Repository                                   | Simulated Robot (Gazebo) | Real Harware |
 |:-------------------------------------------------------------------------------:|:---------------:|:------------:|
