@@ -75,7 +75,7 @@ make install
 **Now that you've installed Gazebo and MoveIt! It's time to clone our team's ROS packages to work with the Xamyab robot!**
 
 ### 2.3 Universal Robot (Modified version to work with 2 UR5 arms)
-This repository provides ROS support for the universal robots: https://github.com/olinrobotics/universal_robot
+The [olinrobotics/universal_robot](/olinrobotics/universal_robot) repository provides ROS support for the universal robots.
 
 Clone the repository into your catkin workspace and make sure you are working with the `hiro-xamyab` branch. Install the dependencies and build it:
 ```bash
@@ -91,17 +91,17 @@ catkin_make      # You can run catkin_make after downloading all packages in Sec
 ```
 
 ### 2.4 Robotiq 2F-140 Gripper
-This ROS package contains the URDF of the gripper, which is needed to spin up the simulated robot in Gazebo. 
+The [olinrobotics/robotiq_2finger_grippers](/olinrobotics/robotiq_2finger_grippers) ROS package contains the URDF of the gripper, which is needed to spin up the simulated robot in Gazebo. 
 
 ```bash
 cd ~/catkin_ws/src/
-git clone https://github.com/olinrobotics/universal_robot.git
+git clone https://github.com/olinrobotics/robotiq_2finger_grippers.git
 cd ..
 catkin_make      # You can run catkin_make after downloading all packages in Section 2.5
 ```
 
 ### 2.5 HIRo Core
-Finally, we need common packages to run sensor software. Clone the main [HIRo repository](https://github.com/olinrobotics/hiro) to your `/src` folder and run `catkin_make`:
+Finally, we need common packages to run sensor software. Clone the main [olinrobotics/hiro](/olinrobotics/hiro) repository to your `/src` folder and run `catkin_make`:
 
 ```bash
 cd ~/catkin_ws/src/
