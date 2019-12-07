@@ -56,7 +56,7 @@ The output should look something similar to:
 **Step 3** Run driver node
 
 This will recursively command the real gripper with different poses/speeds while updating the gripper joints on rviz. `ttyUSB0` is the default device ID, but you should check it using Step 2.
-```javascript
+```ruby
 roslaunch robotiq_2f_gripper_control test_140mm_gripper.launch comport:=/dev/ttyUSB0
 ```
 
