@@ -114,7 +114,7 @@ catkin_make
 To test your installations, run your simulated robot in **Gazebo** and fire up the **MoveIt!** nodes to perform control and planning tasks.
 
 **Step 1** To bring up the simulated robot in Gazebo, run:
-```javascript
+```ruby
 roslaunch ur_gazebo xamyab.launch grippers:=3 sim:=true limited:=true
 ```
 
@@ -131,11 +131,11 @@ roslaunch ur_gazebo xamyab.launch grippers:=3 sim:=true limited:=true
 > `limited:=true` (optional/default) as MoveIt! seems to have difficulties with finding plans for the UR with full joint limits [-2pi, 2pi], this joint_limited version restricts joint limits to [-pi, pi]. 
 
 **Step 2** For setting up the MoveIt! nodes to allow motion planning run:
-```javascript
+```ruby
 roslaunch xamyab_moveit_config xamyab_moveit_planning_execution.launch grippers:=3
 ```
 **Step 3** For starting up RViz with a configuration including the MoveIt! Motion Planning plugin run:
-```javascript
+```ruby
 roslaunch xamyab_moveit_config moveit_rviz.launch
 ```
 
@@ -148,24 +148,26 @@ To work with the real robot, instead of spinning up the simulated robot in Gazeb
 Following the tutorials will help you understand how to connect and control each hardware component separately (i.e. one arm or one gripper). However, if you want to control the whole Xamyab robot, all you need to run are these launch files:
 
 **Step 1** Spin up one simulated gripper and connect with a real gripper:
-```javascript
-roslaunch robotiq_2f_gripper_control xamyab_robotiq_dual_action_server.launch left_sim:=true right_sim:=false
+```ruby
+roslaunch robotiq_2f_gripper_control xamyab_robotiq_dual_action_server.launch left_sim:=true right_sim:=false right_comport:=/dev/ttyUSB0
 ```
 
-`left_sim` and `right_sim` indicate whether the left/right gripper is simulated or real.
+`left_sim` and `right_sim` indicate whether the left/right gripper is simulated or real. 
+
+`right_comport:=/dev/ttyUSB0` indicates the USB port and is needed because the right gripper is real (`right_sim:=false`)
 
 **Step 2** Connect with two robotic arms:
-```bash
-roslaunch ur_modern_driver xamyab_bringup.launch left_robot_ip:=10.42.0.54 right_robot_ip:=10.42.1.175 left_reverse_port:=50001 right_reverse_port:=50002 grippers:=3
+```ruby
+roslaunch ur_modern_driver xamyab_bringup.launch grippers:=3 left_robot_ip:=10.42.0.54 right_robot_ip:=10.42.1.175 left_reverse_port:=50001 right_reverse_port:=50002
 ```
 
 **Step 3** For setting up the MoveIt! nodes to allow motion planning run:
-```javascript
+```ruby
 roslaunch xamyab_moveit_config xamyab_moveit_planning_execution.launch grippers:=3
 ```
 
 **Step 4** For starting up RViz with a configuration including the MoveIt! Motion Planning plugin run:
-```javascript
+```ruby
 roslaunch xamyab_moveit_config moveit_rviz.launch
 ```
 
