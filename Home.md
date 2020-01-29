@@ -1,6 +1,6 @@
 ![HIRo banner](https://raw.githubusercontent.com/olinrobotics/olinrobotics.github.io/master/images/irl.png)
 # Overview
-Documentation in HIRo occurs in 3 different places: Github wiki, [HIRo website](https://olinrobotics.github.io/hiro), and project's repo.
+Technical documentation in HIRo exists in 3 different places: Github wiki, [HIRo website](https://olinrobotics.github.io/hiro), and project's repo. Besides, we also have team documentation on [Google Drive](https://drive.google.com/drive/folders/1NQ9OweQFsFVzjvoeilyEqsV1MVn7Ge4D), [Slack](https://olinrobo.slack.com/), and [Asana](https://app.asana.com/0/home/431002395506459). Please contact the current team leader for access permissions.
 
 ## Github Wiki
 This is where you can find all official documentation about our system. It includes all the essential, up-to-date tutorials and instructions to operate the hardware and manage the software. 
