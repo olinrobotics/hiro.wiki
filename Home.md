@@ -51,6 +51,7 @@ To understand how **Perception** and **Path Planning and Control** are connected
 - [HIRo Path Planning & Control](/olinrobotics/HIRo/wiki/HIRo-Path-Planning-&-Control)
 
 ## Machine Learning
+- [Explore various topics and resources](https://www.notion.so/Machine-Learning-Topic-List-35a6d26acf314e48bd49a74b26462e1e)
 
 # Hardware Documentation
 - [Universal Robot (UR5)](/olinrobotics/HIRo/wiki/Tutorial:-Setting-up-and-running-the-UR5-Robotic-Arm)
