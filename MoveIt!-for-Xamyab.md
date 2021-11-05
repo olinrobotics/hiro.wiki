@@ -158,8 +158,9 @@ roslaunch robotiq_2f_gripper_control xamyab_robotiq_dual_action_server.launch le
 
 **Step 2** Connect with two robotic arms:
 ```ruby
-roslaunch ur_modern_driver xamyab_bringup.launch grippers:=3 left_robot_ip:=10.42.0.54 right_robot_ip:=10.42.1.175 left_reverse_port:=50001 right_reverse_port:=50002
+roslaunch ur_modern_driver xamyab_bringup.launch grippers:=3 left_robot_ip:=10.42.1.175 right_robot_ip:=10.42.0.54 left_reverse_port:=50002 right_reverse_port:=50001
 ```
+Currently, left_robot_ip:=10.42.1.175 and right_robot_ip:=10.42.0.54. But, please check if robotic arms are switched and you have the right IP addresses when running the command.
 
 **Step 3** For setting up the MoveIt! nodes to allow motion planning run:
 ```ruby
