@@ -1,1 +1,1 @@
-If you need help, come find Audrey Lee alee2@olin.edu or Khang Vu minhkhang.vu@students.olin.edu!
+If you need help, come find Merwan Yeditha myeditha@olin.edu or Audrey Lee alee2@olin.edu!
